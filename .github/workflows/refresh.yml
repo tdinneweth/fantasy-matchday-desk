@@ -74,8 +74,9 @@ jobs:
             else
               fails=$((fails + 1))
               echo "collector failed on pass $pass" >&2
-              if [ "$fails" -ge 5 ]; then
-                echo "five failures in a row, giving up until the next trigger" >&2
+              # FPL can be down for half an hour or more mid-update; keep trying
+              if [ "$fails" -ge 45 ]; then
+                echo "45 failures in a row, giving up until the next trigger" >&2
                 break
               fi
             fi

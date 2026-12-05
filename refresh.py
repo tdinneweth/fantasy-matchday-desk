@@ -50,6 +50,10 @@ def get(url, headers=None, cache_seconds=0):
     if out.returncode != 0:
         raise RuntimeError(f"curl failed for {url}: {out.stderr.strip()}")
     data = json.loads(out.stdout)
+    if not isinstance(data, (dict, list)):
+        # FPL answers with a bare string such as "The game is being updated."
+        # while it recalculates. Treat that as a failed read and never cache it.
+        raise RuntimeError(f"no data from {url}: {str(data)[:80]}")
 
     if key:
         with open(key, "w") as fh:
@@ -1195,10 +1199,27 @@ def main():
     with open(CONFIG) as fh:
         cfg = json.load(fh)
 
+    try:
+        with open(STATE) as fh:
+            previous = json.load(fh)
+    except Exception:
+        previous = {}
+
+    def keep(name, build):
+        # One source failing (FPL mid-update, say) should not blank the page or
+        # stop the other source refreshing: carry the last good block forward.
+        try:
+            return build()
+        except Exception as exc:
+            if not previous.get(name):
+                raise
+            print(f"{name} read failed, keeping last reading: {exc}", file=sys.stderr)
+            return dict(previous[name], stale=str(exc)[:160])
+
     state = {
         "updatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "fpl": fpl_block([t for t in cfg.get("fpl", []) if t.get("entry")]),
-        "pro": pro_block(cfg.get("proleague")),
+        "fpl": keep("fpl", lambda: fpl_block([t for t in cfg.get("fpl", []) if t.get("entry")])),
+        "pro": keep("pro", lambda: pro_block(cfg.get("proleague"))),
     }
 
     try:
