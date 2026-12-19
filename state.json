@@ -1,0 +1,7962 @@
+{
+ "updatedAt": "2026-12-19T12:36:24+00:00",
+ "fpl": {
+  "gw": 16,
+  "name": "Gameweek 16",
+  "deadline": "2026-12-19T11:00:00Z",
+  "finished": false,
+  "average": 0,
+  "highest": null,
+  "averages": {
+   "1": 50,
+   "2": 81,
+   "3": 51,
+   "4": 69,
+   "5": 48,
+   "6": 58,
+   "7": 59,
+   "8": 45,
+   "9": 47,
+   "10": 55,
+   "11": 35,
+   "12": 46,
+   "13": 43,
+   "14": 48,
+   "15": 55,
+   "16": 0
+  },
+  "next": {
+   "gw": 17,
+   "deadline": "2026-12-26T11:00:00Z"
+  },
+  "upcoming": [],
+  "market": {
+   "in": [
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 4.5,
+     "perGame": 5.8,
+     "price": 7.1,
+     "priceMove": 0.0,
+     "owned": 31.1,
+     "in": 1640,
+     "out": 567,
+     "yellows": 2,
+     "seasonMinutes": 1098,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "LEE",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2026-12-26T12:30:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "LIV",
+       "home": true,
+       "diff": 4,
+       "kickoff": "2026-12-30T20:15:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "BOU",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2027-01-02T17:30:00Z"
+      }
+     ],
+     "id": 166,
+     "name": "N.Jackson",
+     "photo": "fpl-517052.png",
+     "club": "AVL",
+     "pos": "FWD"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 4.2,
+     "perGame": 5.0,
+     "price": 6.7,
+     "priceMove": 0.0,
+     "owned": 19.3,
+     "in": 1404,
+     "out": 83,
+     "yellows": 1,
+     "seasonMinutes": 1211,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "CRY",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-27T19:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "FUL",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "IPS",
+       "home": true,
+       "diff": 2,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 15,
+     "name": "\u00d8degaard",
+     "photo": "fpl-184029.png",
+     "club": "ARS",
+     "pos": "MID"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 3.7,
+     "perGame": 4.9,
+     "price": 8.0,
+     "priceMove": 0.0,
+     "owned": 41.9,
+     "in": 1207,
+     "out": 185,
+     "yellows": 3,
+     "seasonMinutes": 1330,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "COV",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-27T14:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "IPS",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-30T20:15:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "NEW",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2027-01-03T14:00:00Z"
+      }
+     ],
+     "id": 40,
+     "name": "Rogers",
+     "photo": "fpl-244850.png",
+     "club": "CHE",
+     "pos": "MID"
+    },
+    {
+     "status": "d",
+     "news": "Thigh injury - 75% chance of playing",
+     "newsAt": "2026-10-24T16:30:09.687729Z",
+     "chance": 75,
+     "form": 0.0,
+     "perGame": 7.8,
+     "price": 7.5,
+     "priceMove": 0.0,
+     "owned": 22.5,
+     "in": 1059,
+     "out": 267,
+     "yellows": 1,
+     "seasonMinutes": 521,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "COV",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-27T14:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "IPS",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-30T20:15:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "NEW",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2027-01-03T14:00:00Z"
+      }
+     ],
+     "id": 165,
+     "name": "Jo\u00e3o Pedro",
+     "photo": "fpl-475168.png",
+     "club": "CHE",
+     "pos": "FWD"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": "2026-10-25T17:00:09.888666Z",
+     "chance": 100,
+     "form": 6.0,
+     "perGame": 5.5,
+     "price": 8.1,
+     "priceMove": 0.0,
+     "owned": 36.9,
+     "in": 816,
+     "out": 318,
+     "yellows": 1,
+     "seasonMinutes": 1231,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "HUL",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-26T17:30:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "AVL",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-30T20:15:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "COV",
+       "home": true,
+       "diff": 2,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 366,
+     "name": "Wirtz",
+     "photo": "fpl-494595.png",
+     "club": "LIV",
+     "pos": "MID"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 5.5,
+     "perGame": 4.5,
+     "price": 5.6,
+     "priceMove": 0.0,
+     "owned": 3.9,
+     "in": 775,
+     "out": 39,
+     "yellows": 0,
+     "seasonMinutes": 1159,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "IPS",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-26T15:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "COV",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "CRY",
+       "home": true,
+       "diff": 2,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 86,
+     "name": "Lewis-Potter",
+     "photo": "fpl-249231.png",
+     "club": "BRE",
+     "pos": "MID"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 5.8,
+     "perGame": 5.1,
+     "price": 5.9,
+     "priceMove": 0.0,
+     "owned": 13.0,
+     "in": 713,
+     "out": 107,
+     "yellows": 1,
+     "seasonMinutes": 1350,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "TOT",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-26T15:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "CRY",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "AVL",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2027-01-02T17:30:00Z"
+      }
+     ],
+     "id": 60,
+     "name": "Hill",
+     "photo": "fpl-463981.png",
+     "club": "BOU",
+     "pos": "DEF"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": "2026-11-08T14:30:09.097484Z",
+     "chance": 100,
+     "form": 2.0,
+     "perGame": 3.2,
+     "price": 7.8,
+     "priceMove": 0.0,
+     "owned": 7.8,
+     "in": 711,
+     "out": 74,
+     "yellows": 4,
+     "seasonMinutes": 1008,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "IPS",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-26T15:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "COV",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "CRY",
+       "home": true,
+       "diff": 2,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 106,
+     "name": "Thiago",
+     "photo": "fpl-502500.png",
+     "club": "BRE",
+     "pos": "FWD"
+    }
+   ],
+   "out": [
+    {
+     "status": "d",
+     "news": "Knock - 75% chance of playing",
+     "newsAt": "2026-12-17T15:30:05.764040Z",
+     "chance": 75,
+     "form": 5.5,
+     "perGame": 4.8,
+     "price": 6.4,
+     "priceMove": 0.0,
+     "owned": 26.1,
+     "in": 184,
+     "out": 1661,
+     "yellows": 3,
+     "seasonMinutes": 1299,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "AVL",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-26T12:30:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "HUL",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-29T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "EVE",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2027-01-01T20:00:00Z"
+      }
+     ],
+     "id": 346,
+     "name": "Calvert-Lewin",
+     "photo": "fpl-177815.png",
+     "club": "LEE",
+     "pos": "FWD"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 6.2,
+     "perGame": 5.1,
+     "price": 6.5,
+     "priceMove": 0.0,
+     "owned": 23.0,
+     "in": 555,
+     "out": 1185,
+     "yellows": 1,
+     "seasonMinutes": 1325,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "MCI",
+       "home": true,
+       "diff": 4,
+       "kickoff": "2026-12-26T20:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "NFO",
+       "home": true,
+       "diff": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "CHE",
+       "home": false,
+       "diff": 4,
+       "kickoff": "2027-01-03T14:00:00Z"
+      }
+     ],
+     "id": 453,
+     "name": "Barnes",
+     "photo": "fpl-201666.png",
+     "club": "NEW",
+     "pos": "MID"
+    },
+    {
+     "status": "d",
+     "news": "Knee injury - 25% chance of playing",
+     "newsAt": "2026-12-10T07:00:06.082425Z",
+     "chance": 25,
+     "form": 2.2,
+     "perGame": 4.0,
+     "price": 6.4,
+     "priceMove": 0.0,
+     "owned": 12.7,
+     "in": 4,
+     "out": 1090,
+     "yellows": 3,
+     "seasonMinutes": 1260,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "HUL",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-26T17:30:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "AVL",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-30T20:15:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "COV",
+       "home": true,
+       "diff": 2,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 356,
+     "name": "Virgil",
+     "photo": "fpl-97032.png",
+     "club": "LIV",
+     "pos": "DEF"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": "2026-11-05T20:30:09.025008Z",
+     "chance": 100,
+     "form": 0.8,
+     "perGame": 5.2,
+     "price": 4.6,
+     "priceMove": 0.0,
+     "owned": 17.2,
+     "in": 88,
+     "out": 1005,
+     "yellows": 1,
+     "seasonMinutes": 1001,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "CRY",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-27T19:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "FUL",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "IPS",
+       "home": true,
+       "diff": 2,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 31,
+     "name": "Konsa",
+     "photo": "fpl-199798.png",
+     "club": "ARS",
+     "pos": "DEF"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": "2026-09-27T10:30:09.051435Z",
+     "chance": 100,
+     "form": 2.2,
+     "perGame": 5.3,
+     "price": 9.3,
+     "priceMove": 0.0,
+     "owned": 24.9,
+     "in": 185,
+     "out": 939,
+     "yellows": 1,
+     "seasonMinutes": 1153,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "HUL",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-26T17:30:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "AVL",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-30T20:15:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "COV",
+       "home": true,
+       "diff": 2,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 379,
+     "name": "Isak",
+     "photo": "fpl-219168.png",
+     "club": "LIV",
+     "pos": "FWD"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": "2026-12-14T20:30:05.420710Z",
+     "chance": 100,
+     "form": 2.5,
+     "perGame": 5.1,
+     "price": 5.2,
+     "priceMove": 0.0,
+     "owned": 20.7,
+     "in": 104,
+     "out": 708,
+     "yellows": 3,
+     "seasonMinutes": 1215,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "BOU",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2026-12-26T15:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "BHA",
+       "home": true,
+       "diff": 4,
+       "kickoff": "2026-12-29T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "MCI",
+       "home": false,
+       "diff": 5,
+       "kickoff": "2027-01-03T16:30:00Z"
+      }
+     ],
+     "id": 112,
+     "name": "Van Hecke",
+     "photo": "fpl-469142.png",
+     "club": "TOT",
+     "pos": "DEF"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 3.2,
+     "perGame": 5.3,
+     "price": 6.8,
+     "priceMove": 0.0,
+     "owned": 33.5,
+     "in": 642,
+     "out": 695,
+     "yellows": 1,
+     "seasonMinutes": 1250,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "TOT",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-26T15:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "CRY",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "AVL",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2027-01-02T17:30:00Z"
+      }
+     ],
+     "id": 79,
+     "name": "Evanilson",
+     "photo": "fpl-444102.png",
+     "club": "BOU",
+     "pos": "FWD"
+    },
+    {
+     "status": "i",
+     "news": "Thigh injury - Unknown return date",
+     "newsAt": "2026-12-14T21:30:06.231567Z",
+     "chance": 0,
+     "form": 5.8,
+     "perGame": 5.2,
+     "price": 5.6,
+     "priceMove": 0.0,
+     "owned": 2.8,
+     "in": 14,
+     "out": 641,
+     "yellows": 6,
+     "seasonMinutes": 1204,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "LIV",
+       "home": true,
+       "diff": 4,
+       "kickoff": "2026-12-26T17:30:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "LEE",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2026-12-29T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "SUN",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 295,
+     "name": "McBurnie",
+     "photo": "fpl-169432.png",
+     "club": "HUL",
+     "pos": "FWD"
+    }
+   ],
+   "form": [
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 6.2,
+     "perGame": 5.1,
+     "price": 6.5,
+     "priceMove": 0.0,
+     "owned": 23.0,
+     "in": 555,
+     "out": 1185,
+     "yellows": 1,
+     "seasonMinutes": 1325,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "MCI",
+       "home": true,
+       "diff": 4,
+       "kickoff": "2026-12-26T20:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "NFO",
+       "home": true,
+       "diff": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "CHE",
+       "home": false,
+       "diff": 4,
+       "kickoff": "2027-01-03T14:00:00Z"
+      }
+     ],
+     "id": 453,
+     "name": "Barnes",
+     "photo": "fpl-201666.png",
+     "club": "NEW",
+     "pos": "MID"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 6.0,
+     "perGame": 3.9,
+     "price": 6.3,
+     "priceMove": 0.0,
+     "owned": 2.9,
+     "in": 514,
+     "out": 28,
+     "yellows": 0,
+     "seasonMinutes": 835,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "IPS",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-26T15:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "COV",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "CRY",
+       "home": true,
+       "diff": 2,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 95,
+     "name": "O.Dango",
+     "photo": "fpl-533463.png",
+     "club": "BRE",
+     "pos": "MID"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": "2026-10-25T17:00:09.888666Z",
+     "chance": 100,
+     "form": 6.0,
+     "perGame": 5.5,
+     "price": 8.1,
+     "priceMove": 0.0,
+     "owned": 36.9,
+     "in": 816,
+     "out": 318,
+     "yellows": 1,
+     "seasonMinutes": 1231,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "HUL",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-26T17:30:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "AVL",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-30T20:15:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "COV",
+       "home": true,
+       "diff": 2,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 366,
+     "name": "Wirtz",
+     "photo": "fpl-494595.png",
+     "club": "LIV",
+     "pos": "MID"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 5.8,
+     "perGame": 5.1,
+     "price": 5.9,
+     "priceMove": 0.0,
+     "owned": 13.0,
+     "in": 713,
+     "out": 107,
+     "yellows": 1,
+     "seasonMinutes": 1350,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "TOT",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-26T15:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "CRY",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "AVL",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2027-01-02T17:30:00Z"
+      }
+     ],
+     "id": 60,
+     "name": "Hill",
+     "photo": "fpl-463981.png",
+     "club": "BOU",
+     "pos": "DEF"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 5.8,
+     "perGame": 5.6,
+     "price": 4.7,
+     "priceMove": 0.0,
+     "owned": 14.6,
+     "in": 349,
+     "out": 86,
+     "yellows": 1,
+     "seasonMinutes": 1350,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "LIV",
+       "home": true,
+       "diff": 4,
+       "kickoff": "2026-12-26T17:30:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "LEE",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2026-12-29T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "SUN",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 572,
+     "name": "Tzolakis",
+     "photo": "fpl-473284.png",
+     "club": "HUL",
+     "pos": "GK"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 5.5,
+     "perGame": 4.2,
+     "price": 5.0,
+     "priceMove": 0.0,
+     "owned": 6.7,
+     "in": 408,
+     "out": 41,
+     "yellows": 0,
+     "seasonMinutes": 1354,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "IPS",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-26T15:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "COV",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "CRY",
+       "home": true,
+       "diff": 2,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 82,
+     "name": "Kelleher",
+     "photo": "fpl-200720.png",
+     "club": "BRE",
+     "pos": "GK"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 5.5,
+     "perGame": 4.5,
+     "price": 5.6,
+     "priceMove": 0.0,
+     "owned": 3.9,
+     "in": 775,
+     "out": 39,
+     "yellows": 0,
+     "seasonMinutes": 1159,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "IPS",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-26T15:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "COV",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "CRY",
+       "home": true,
+       "diff": 2,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 86,
+     "name": "Lewis-Potter",
+     "photo": "fpl-249231.png",
+     "club": "BRE",
+     "pos": "MID"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": "2026-07-23T12:01:23.481435Z",
+     "chance": 100,
+     "form": 5.3,
+     "perGame": 4.7,
+     "price": 5.1,
+     "priceMove": 0.0,
+     "owned": 4.4,
+     "in": 85,
+     "out": 224,
+     "yellows": 1,
+     "seasonMinutes": 1152,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "CHE",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2026-12-27T14:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "BRE",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "LIV",
+       "home": false,
+       "diff": 4,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 183,
+     "name": "Rudoni",
+     "photo": "fpl-480457.png",
+     "club": "COV",
+     "pos": "MID"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": "2026-10-19T13:00:10.543876Z",
+     "chance": 100,
+     "form": 5.2,
+     "perGame": 6.7,
+     "price": 15.8,
+     "priceMove": 0.0,
+     "owned": 78.5,
+     "in": 288,
+     "out": 149,
+     "yellows": 0,
+     "seasonMinutes": 1339,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "NEW",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-26T20:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "EVE",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-29T20:15:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "TOT",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2027-01-03T16:30:00Z"
+      }
+     ],
+     "id": 411,
+     "name": "Haaland",
+     "photo": "fpl-223094.png",
+     "club": "MCI",
+     "pos": "FWD"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 5.2,
+     "perGame": 3.3,
+     "price": 4.9,
+     "priceMove": 0.0,
+     "owned": 2.2,
+     "in": 83,
+     "out": 64,
+     "yellows": 1,
+     "seasonMinutes": 1169,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "MCI",
+       "home": true,
+       "diff": 4,
+       "kickoff": "2026-12-26T20:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "NFO",
+       "home": true,
+       "diff": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "CHE",
+       "home": false,
+       "diff": 4,
+       "kickoff": "2027-01-03T14:00:00Z"
+      }
+     ],
+     "id": 445,
+     "name": "Thiaw",
+     "photo": "fpl-465642.png",
+     "club": "NEW",
+     "pos": "DEF"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": "2026-09-19T11:30:09.355376Z",
+     "chance": 100,
+     "form": 5.0,
+     "perGame": 4.1,
+     "price": 5.0,
+     "priceMove": 0.0,
+     "owned": 2.0,
+     "in": 184,
+     "out": 45,
+     "yellows": 3,
+     "seasonMinutes": 591,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "LEE",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2026-12-26T12:30:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "LIV",
+       "home": true,
+       "diff": 4,
+       "kickoff": "2026-12-30T20:15:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "BOU",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2027-01-02T17:30:00Z"
+      }
+     ],
+     "id": 52,
+     "name": "Alysson",
+     "photo": "fpl-653481.png",
+     "club": "AVL",
+     "pos": "MID"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 5.0,
+     "perGame": 4.7,
+     "price": 6.5,
+     "priceMove": 0.0,
+     "owned": 5.0,
+     "in": 620,
+     "out": 60,
+     "yellows": 4,
+     "seasonMinutes": 1116,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "COV",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-27T14:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "IPS",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-30T20:15:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "NEW",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2027-01-03T14:00:00Z"
+      }
+     ],
+     "id": 156,
+     "name": "Neto",
+     "photo": "fpl-247632.png",
+     "club": "CHE",
+     "pos": "MID"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": "2026-11-21T17:30:05.694046Z",
+     "chance": 100,
+     "form": 5.0,
+     "perGame": 4.1,
+     "price": 5.5,
+     "priceMove": 0.0,
+     "owned": 0.5,
+     "in": 21,
+     "out": 44,
+     "yellows": 7,
+     "seasonMinutes": 991,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "ARS",
+       "home": true,
+       "diff": 4,
+       "kickoff": "2026-12-27T19:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "BOU",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "BRE",
+       "home": false,
+       "diff": 4,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 211,
+     "name": "Yeremy",
+     "photo": "fpl-488024.png",
+     "club": "CRY",
+     "pos": "MID"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": "2026-08-22T17:30:07.668197Z",
+     "chance": 100,
+     "form": 5.0,
+     "perGame": 4.8,
+     "price": 4.2,
+     "priceMove": 0.0,
+     "owned": 12.1,
+     "in": 374,
+     "out": 119,
+     "yellows": 2,
+     "seasonMinutes": 1301,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "LIV",
+       "home": true,
+       "diff": 4,
+       "kickoff": "2026-12-26T17:30:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "LEE",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2026-12-29T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "SUN",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 279,
+     "name": "Ajayi",
+     "photo": "fpl-146426.png",
+     "club": "HUL",
+     "pos": "DEF"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 4.8,
+     "perGame": 3.2,
+     "price": 5.3,
+     "priceMove": 0.0,
+     "owned": 1.1,
+     "in": 75,
+     "out": 67,
+     "yellows": 2,
+     "seasonMinutes": 519,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "BHA",
+       "home": true,
+       "diff": 4,
+       "kickoff": "2026-12-26T15:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "ARS",
+       "home": true,
+       "diff": 4,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "NFO",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 271,
+     "name": "Muniz",
+     "photo": "fpl-244042.png",
+     "club": "FUL",
+     "pos": "FWD"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 4.7,
+     "perGame": 3.7,
+     "price": 5.9,
+     "priceMove": 0.0,
+     "owned": 0.4,
+     "in": 91,
+     "out": 4,
+     "yellows": 1,
+     "seasonMinutes": 877,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "IPS",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-26T15:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "COV",
+       "home": false,
+       "diff": 2,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "CRY",
+       "home": true,
+       "diff": 2,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 105,
+     "name": "Anthony",
+     "photo": "fpl-444180.png",
+     "club": "BRE",
+     "pos": "MID"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": "2026-10-16T17:30:09.546992Z",
+     "chance": 100,
+     "form": 4.7,
+     "perGame": 4.8,
+     "price": 8.0,
+     "priceMove": 0.0,
+     "owned": 15.9,
+     "in": 178,
+     "out": 470,
+     "yellows": 0,
+     "seasonMinutes": 1260,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "MUN",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-27T16:30:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "NEW",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "FUL",
+       "home": true,
+       "diff": 2,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 480,
+     "name": "Gibbs-White",
+     "photo": "fpl-222531.png",
+     "club": "NFO",
+     "pos": "MID"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 4.7,
+     "perGame": 4.8,
+     "price": 3.9,
+     "priceMove": 0.0,
+     "owned": 3.0,
+     "in": 93,
+     "out": 32,
+     "yellows": 3,
+     "seasonMinutes": 817,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "EVE",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-26T15:00:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "MUN",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2026-12-30T19:30:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "HUL",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2027-01-02T15:00:00Z"
+      }
+     ],
+     "id": 539,
+     "name": "O'Nien",
+     "photo": "fpl-167512.png",
+     "club": "SUN",
+     "pos": "DEF"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": "2026-09-16T19:30:08.742410Z",
+     "chance": 100,
+     "form": 4.5,
+     "perGame": 3.6,
+     "price": 5.5,
+     "priceMove": 0.0,
+     "owned": 0.1,
+     "in": 11,
+     "out": 10,
+     "yellows": 3,
+     "seasonMinutes": 694,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "LEE",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2026-12-26T12:30:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "LIV",
+       "home": true,
+       "diff": 4,
+       "kickoff": "2026-12-30T20:15:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "BOU",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2027-01-02T17:30:00Z"
+      }
+     ],
+     "id": 54,
+     "name": "Gomes",
+     "photo": "fpl-448089.png",
+     "club": "AVL",
+     "pos": "MID"
+    },
+    {
+     "status": "a",
+     "news": "",
+     "newsAt": null,
+     "chance": null,
+     "form": 4.5,
+     "perGame": 5.8,
+     "price": 7.1,
+     "priceMove": 0.0,
+     "owned": 31.1,
+     "in": 1640,
+     "out": 567,
+     "yellows": 2,
+     "seasonMinutes": 1098,
+     "next": [
+      {
+       "gw": 17,
+       "opp": "LEE",
+       "home": true,
+       "diff": 3,
+       "kickoff": "2026-12-26T12:30:00Z"
+      },
+      {
+       "gw": 18,
+       "opp": "LIV",
+       "home": true,
+       "diff": 4,
+       "kickoff": "2026-12-30T20:15:00Z"
+      },
+      {
+       "gw": 19,
+       "opp": "BOU",
+       "home": false,
+       "diff": 3,
+       "kickoff": "2027-01-02T17:30:00Z"
+      }
+     ],
+     "id": 166,
+     "name": "N.Jackson",
+     "photo": "fpl-517052.png",
+     "club": "AVL",
+     "pos": "FWD"
+    }
+   ]
+  },
+  "matches": [
+   {
+    "home": "BRE",
+    "away": "NEW",
+    "homeBadge": "fpl-club-94.png",
+    "awayBadge": "fpl-club-4.png",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "minutes": 5,
+    "started": true,
+    "finished": false,
+    "kickoff": "2026-12-19T12:30:00Z",
+    "events": [
+     {
+      "kind": "goal",
+      "player": "O.Dango",
+      "club": "BRE",
+      "count": 1
+     },
+     {
+      "kind": "assist",
+      "player": "Thiago",
+      "club": "BRE",
+      "count": 1
+     }
+    ]
+   },
+   {
+    "home": "BOU",
+    "away": "COV",
+    "homeBadge": "fpl-club-91.png",
+    "awayBadge": "fpl-club-9.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "minutes": 0,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-19T15:00:00Z",
+    "events": []
+   },
+   {
+    "home": "LEE",
+    "away": "FUL",
+    "homeBadge": "fpl-club-2.png",
+    "awayBadge": "fpl-club-54.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "minutes": 0,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-19T15:00:00Z",
+    "events": []
+   },
+   {
+    "home": "MCI",
+    "away": "HUL",
+    "homeBadge": "fpl-club-43.png",
+    "awayBadge": "fpl-club-88.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "minutes": 0,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-19T15:00:00Z",
+    "events": []
+   },
+   {
+    "home": "LIV",
+    "away": "TOT",
+    "homeBadge": "fpl-club-14.png",
+    "awayBadge": "fpl-club-6.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "minutes": 0,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-19T17:30:00Z",
+    "events": []
+   },
+   {
+    "home": "BHA",
+    "away": "IPS",
+    "homeBadge": "fpl-club-36.png",
+    "awayBadge": "fpl-club-40.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "minutes": 0,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-20T14:00:00Z",
+    "events": []
+   },
+   {
+    "home": "NFO",
+    "away": "EVE",
+    "homeBadge": "fpl-club-17.png",
+    "awayBadge": "fpl-club-11.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "minutes": 0,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-20T14:00:00Z",
+    "events": []
+   },
+   {
+    "home": "SUN",
+    "away": "CRY",
+    "homeBadge": "fpl-club-56.png",
+    "awayBadge": "fpl-club-31.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "minutes": 0,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-20T14:00:00Z",
+    "events": []
+   },
+   {
+    "home": "ARS",
+    "away": "MUN",
+    "homeBadge": "fpl-club-3.png",
+    "awayBadge": "fpl-club-1.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "minutes": 0,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-20T16:30:00Z",
+    "events": []
+   },
+   {
+    "home": "CHE",
+    "away": "AVL",
+    "homeBadge": "fpl-club-8.png",
+    "awayBadge": "fpl-club-7.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "minutes": 0,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-21T20:00:00Z",
+    "events": []
+   }
+  ],
+  "teams": [
+   {
+    "game": "FPL",
+    "id": 952321,
+    "name": "Cabo Merde",
+    "manager": "Tom Dinneweth",
+    "gwPoints": 11,
+    "hit": 0,
+    "benchPoints": 1,
+    "totalPoints": 868,
+    "overallRank": 1903315,
+    "gwRank": 8897606,
+    "overallMove": {
+     "from": 1903315,
+     "to": 1903315,
+     "delta": 0,
+     "basis": "GW15"
+    },
+    "weekMove": {
+     "from": 9476110,
+     "to": 8897606,
+     "delta": 578504,
+     "basis": "GW14"
+    },
+    "chip": null,
+    "transfersMade": 1,
+    "autoSubs": 0,
+    "freeTransfers": 1,
+    "chipsPlayed": [
+     {
+      "name": "3xc",
+      "w": 13
+     },
+     {
+      "name": "wildcard",
+      "w": 14
+     }
+    ],
+    "value": 103.4,
+    "bank": 0.5,
+    "history": [
+     {
+      "w": 1,
+      "pts": 45,
+      "total": 45,
+      "rank": 5859118,
+      "overall": 5859109,
+      "bench": 5
+     },
+     {
+      "w": 2,
+      "pts": 87,
+      "total": 132,
+      "rank": 3559888,
+      "overall": 4321804,
+      "bench": 14
+     },
+     {
+      "w": 3,
+      "pts": 57,
+      "total": 189,
+      "rank": 3062890,
+      "overall": 3652481,
+      "bench": 7
+     },
+     {
+      "w": 4,
+      "pts": 89,
+      "total": 278,
+      "rank": 1045998,
+      "overall": 2118566,
+      "bench": 8
+     },
+     {
+      "w": 5,
+      "pts": 42,
+      "total": 320,
+      "rank": 7519011,
+      "overall": 2682011,
+      "bench": 9
+     },
+     {
+      "w": 6,
+      "pts": 46,
+      "total": 366,
+      "rank": 8890480,
+      "overall": 3953037,
+      "bench": 4
+     },
+     {
+      "w": 7,
+      "pts": 66,
+      "total": 432,
+      "rank": 3646633,
+      "overall": 3643637,
+      "bench": 9
+     },
+     {
+      "w": 8,
+      "pts": 75,
+      "total": 507,
+      "rank": 100919,
+      "overall": 1915752,
+      "bench": 14
+     },
+     {
+      "w": 9,
+      "pts": 69,
+      "total": 576,
+      "rank": 537418,
+      "overall": 1237225,
+      "bench": 7
+     },
+     {
+      "w": 10,
+      "pts": 71,
+      "total": 647,
+      "rank": 1164487,
+      "overall": 957624,
+      "bench": 9
+     },
+     {
+      "w": 11,
+      "pts": 43,
+      "total": 690,
+      "rank": 2179955,
+      "overall": 792282,
+      "bench": 3
+     },
+     {
+      "w": 12,
+      "pts": 46,
+      "total": 736,
+      "rank": 5988183,
+      "overall": 937388,
+      "bench": 10
+     },
+     {
+      "w": 13,
+      "pts": 50,
+      "total": 786,
+      "rank": 3097094,
+      "overall": 907725,
+      "bench": 4
+     },
+     {
+      "w": 14,
+      "pts": 36,
+      "total": 822,
+      "rank": 9476110,
+      "overall": 1245651,
+      "bench": 13
+     },
+     {
+      "w": 15,
+      "pts": 43,
+      "total": 865,
+      "rank": 8897606,
+      "overall": 1903315,
+      "bench": 21
+     },
+     {
+      "w": 16,
+      "pts": 0,
+      "total": 865,
+      "rank": null,
+      "overall": 1903315,
+      "bench": 0
+     }
+    ],
+    "transfers": [
+     {
+      "w": 16,
+      "at": "2026-12-15T11:07:43.540204Z",
+      "in": {
+       "name": "Gomez",
+       "pos": "MID",
+       "club": "BHA",
+       "badge": "fpl-club-36.png",
+       "photo": "fpl-514254.png",
+       "price": 5.0
+      },
+      "out": {
+       "name": "McGinn",
+       "pos": "MID",
+       "club": "AVL",
+       "badge": "fpl-club-7.png",
+       "photo": "fpl-122806.png",
+       "price": 5.4
+      }
+     },
+     {
+      "w": 15,
+      "at": "2026-12-06T10:41:19.494932Z",
+      "in": {
+       "name": "Thiago",
+       "pos": "FWD",
+       "club": "BRE",
+       "badge": "fpl-club-94.png",
+       "photo": "fpl-502500.png",
+       "price": 7.7
+      },
+      "out": {
+       "name": "N.Jackson",
+       "pos": "FWD",
+       "club": "AVL",
+       "badge": "fpl-club-7.png",
+       "photo": "fpl-517052.png",
+       "price": 6.9
+      }
+     },
+     {
+      "w": 14,
+      "at": "2026-12-04T10:12:55.769965Z",
+      "in": {
+       "name": "Haaland",
+       "pos": "FWD",
+       "club": "MCI",
+       "badge": "fpl-club-43.png",
+       "photo": "fpl-223094.png",
+       "price": 15.7
+      },
+      "out": {
+       "name": "Isak",
+       "pos": "FWD",
+       "club": "LIV",
+       "badge": "fpl-club-14.png",
+       "photo": "fpl-219168.png",
+       "price": 9.3
+      }
+     },
+     {
+      "w": 14,
+      "at": "2026-12-04T10:12:55.769792Z",
+      "in": {
+       "name": "Barnes",
+       "pos": "MID",
+       "club": "NEW",
+       "badge": "fpl-club-4.png",
+       "photo": "fpl-201666.png",
+       "price": 6.2
+      },
+      "out": {
+       "name": "Doku",
+       "pos": "MID",
+       "club": "MCI",
+       "badge": "fpl-club-43.png",
+       "photo": "fpl-248875.png",
+       "price": 7.5
+      }
+     },
+     {
+      "w": 14,
+      "at": "2026-12-04T10:12:55.769625Z",
+      "in": {
+       "name": "O.Dango",
+       "pos": "MID",
+       "club": "BRE",
+       "badge": "fpl-club-94.png",
+       "photo": "fpl-533463.png",
+       "price": 6.2
+      },
+      "out": {
+       "name": "Schade",
+       "pos": "MID",
+       "club": "BRE",
+       "badge": "fpl-club-94.png",
+       "photo": "fpl-513418.png",
+       "price": 6.0
+      }
+     },
+     {
+      "w": 14,
+      "at": "2026-12-04T10:12:55.769447Z",
+      "in": {
+       "name": "McGinn",
+       "pos": "MID",
+       "club": "AVL",
+       "badge": "fpl-club-7.png",
+       "photo": "fpl-122806.png",
+       "price": 5.5
+      },
+      "out": {
+       "name": "Rogers",
+       "pos": "MID",
+       "club": "CHE",
+       "badge": "fpl-club-8.png",
+       "photo": "fpl-244850.png",
+       "price": 7.8
+      }
+     },
+     {
+      "w": 14,
+      "at": "2026-12-04T10:12:55.769262Z",
+      "in": {
+       "name": "De Cuyper",
+       "pos": "DEF",
+       "club": "BHA",
+       "badge": "fpl-club-36.png",
+       "photo": "fpl-465730.png",
+       "price": 5.6
+      },
+      "out": {
+       "name": "Castagne",
+       "pos": "DEF",
+       "club": "FUL",
+       "badge": "fpl-club-54.png",
+       "photo": "fpl-166477.png",
+       "price": 4.5
+      }
+     },
+     {
+      "w": 14,
+      "at": "2026-12-04T10:12:55.769095Z",
+      "in": {
+       "name": "Ajer",
+       "pos": "DEF",
+       "club": "BRE",
+       "badge": "fpl-club-94.png",
+       "photo": "fpl-191866.png",
+       "price": 4.6
+      },
+      "out": {
+       "name": "Van Hecke",
+       "pos": "DEF",
+       "club": "TOT",
+       "badge": "fpl-club-6.png",
+       "photo": "fpl-469142.png",
+       "price": 5.2
+      }
+     },
+     {
+      "w": 14,
+      "at": "2026-12-04T10:12:55.768919Z",
+      "in": {
+       "name": "Hill",
+       "pos": "DEF",
+       "club": "BOU",
+       "badge": "fpl-club-91.png",
+       "photo": "fpl-463981.png",
+       "price": 5.8
+      },
+      "out": {
+       "name": "Konsa",
+       "pos": "DEF",
+       "club": "ARS",
+       "badge": "fpl-club-3.png",
+       "photo": "fpl-199798.png",
+       "price": 4.6
+      }
+     },
+     {
+      "w": 14,
+      "at": "2026-12-04T10:12:55.768729Z",
+      "in": {
+       "name": "Kinsky",
+       "pos": "GK",
+       "club": "TOT",
+       "badge": "fpl-club-6.png",
+       "photo": "fpl-485055.png",
+       "price": 4.5
+      },
+      "out": {
+       "name": "Suzuki",
+       "pos": "GK",
+       "club": "AVL",
+       "badge": "fpl-club-7.png",
+       "photo": "fpl-433969.png",
+       "price": 5.1
+      }
+     },
+     {
+      "w": 14,
+      "at": "2026-12-04T10:12:55.768481Z",
+      "in": {
+       "name": "Trafford",
+       "pos": "GK",
+       "club": "LEE",
+       "badge": "fpl-club-2.png",
+       "photo": "fpl-432720.png",
+       "price": 5.1
+      },
+      "out": {
+       "name": "Raya",
+       "pos": "GK",
+       "club": "ARS",
+       "badge": "fpl-club-3.png",
+       "photo": "fpl-154561.png",
+       "price": 6.1
+      }
+     },
+     {
+      "w": 13,
+      "at": "2026-11-30T11:16:44.077328Z",
+      "in": {
+       "name": "Wirtz",
+       "pos": "MID",
+       "club": "LIV",
+       "badge": "fpl-club-14.png",
+       "photo": "fpl-494595.png",
+       "price": 7.6
+      },
+      "out": {
+       "name": "Mbeumo",
+       "pos": "MID",
+       "club": "MUN",
+       "badge": "fpl-club-1.png",
+       "photo": "fpl-446008.png",
+       "price": 7.7
+      }
+     },
+     {
+      "w": 12,
+      "at": "2026-11-23T11:22:50.199381Z",
+      "in": {
+       "name": "Suzuki",
+       "pos": "GK",
+       "club": "AVL",
+       "badge": "fpl-club-7.png",
+       "photo": "fpl-433969.png",
+       "price": 5.1
+      },
+      "out": {
+       "name": "Scherpen",
+       "pos": "GK",
+       "club": "IPS",
+       "badge": "fpl-club-40.png",
+       "photo": "fpl-240514.png",
+       "price": 4.4
+      }
+     },
+     {
+      "w": 11,
+      "at": "2026-11-19T12:11:31.165600Z",
+      "in": {
+       "name": "Van Hecke",
+       "pos": "DEF",
+       "club": "TOT",
+       "badge": "fpl-club-6.png",
+       "photo": "fpl-469142.png",
+       "price": 5.1
+      },
+      "out": {
+       "name": "Mitchell",
+       "pos": "DEF",
+       "club": "CRY",
+       "badge": "fpl-club-31.png",
+       "photo": "fpl-244723.png",
+       "price": 4.5
+      }
+     },
+     {
+      "w": 10,
+      "at": "2026-11-05T10:20:13.403542Z",
+      "in": {
+       "name": "Isak",
+       "pos": "FWD",
+       "club": "LIV",
+       "badge": "fpl-club-14.png",
+       "photo": "fpl-219168.png",
+       "price": 9.2
+      },
+      "out": {
+       "name": "Calvert-Lewin",
+       "pos": "FWD",
+       "club": "LEE",
+       "badge": "fpl-club-2.png",
+       "photo": "fpl-177815.png",
+       "price": 6.0
+      }
+     },
+     {
+      "w": 9,
+      "at": "2026-10-30T19:01:33.430280Z",
+      "in": {
+       "name": "Evanilson",
+       "pos": "FWD",
+       "club": "BOU",
+       "badge": "fpl-club-91.png",
+       "photo": "fpl-444102.png",
+       "price": 6.3
+      },
+      "out": {
+       "name": "Jo\u00e3o Pedro",
+       "pos": "FWD",
+       "club": "CHE",
+       "badge": "fpl-club-8.png",
+       "photo": "fpl-475168.png",
+       "price": 7.6
+      }
+     },
+     {
+      "w": 8,
+      "at": "2026-10-22T08:12:32.512016Z",
+      "in": {
+       "name": "Doku",
+       "pos": "MID",
+       "club": "MCI",
+       "badge": "fpl-club-43.png",
+       "photo": "fpl-248875.png",
+       "price": 7.5
+      },
+      "out": {
+       "name": "B.Fernandes",
+       "pos": "MID",
+       "club": "MUN",
+       "badge": "fpl-club-1.png",
+       "photo": "fpl-141746.png",
+       "price": 11.8
+      }
+     },
+     {
+      "w": 7,
+      "at": "2026-10-14T20:27:57.882387Z",
+      "in": {
+       "name": "N.Jackson",
+       "pos": "FWD",
+       "club": "AVL",
+       "badge": "fpl-club-7.png",
+       "photo": "fpl-517052.png",
+       "price": 6.6
+      },
+      "out": {
+       "name": "Isak",
+       "pos": "FWD",
+       "club": "LIV",
+       "badge": "fpl-club-14.png",
+       "photo": "fpl-219168.png",
+       "price": 9.0
+      }
+     },
+     {
+      "w": 6,
+      "at": "2026-10-09T22:22:00.757838Z",
+      "in": {
+       "name": "Castagne",
+       "pos": "DEF",
+       "club": "FUL",
+       "badge": "fpl-club-54.png",
+       "photo": "fpl-166477.png",
+       "price": 4.5
+      },
+      "out": {
+       "name": "Ballard",
+       "pos": "DEF",
+       "club": "SUN",
+       "badge": "fpl-club-56.png",
+       "photo": "fpl-223827.png",
+       "price": 4.9
+      }
+     },
+     {
+      "w": 5,
+      "at": "2026-09-18T12:31:40.120715Z",
+      "in": {
+       "name": "Tavernier",
+       "pos": "MID",
+       "club": "BOU",
+       "badge": "fpl-club-91.png",
+       "photo": "fpl-201658.png",
+       "price": 6.1
+      },
+      "out": {
+       "name": "Elanga",
+       "pos": "MID",
+       "club": "NEW",
+       "badge": "fpl-club-4.png",
+       "photo": "fpl-449434.png",
+       "price": 6.1
+      }
+     },
+     {
+      "w": 4,
+      "at": "2026-09-11T09:24:01.421237Z",
+      "in": {
+       "name": "Rogers",
+       "pos": "MID",
+       "club": "CHE",
+       "badge": "fpl-club-8.png",
+       "photo": "fpl-244850.png",
+       "price": 7.6
+      },
+      "out": {
+       "name": "Tzolis",
+       "pos": "MID",
+       "club": "ARS",
+       "badge": "fpl-club-3.png",
+       "photo": "fpl-439509.png",
+       "price": 6.4
+      }
+     },
+     {
+      "w": 4,
+      "at": "2026-09-11T09:24:01.420707Z",
+      "in": {
+       "name": "Elanga",
+       "pos": "MID",
+       "club": "NEW",
+       "badge": "fpl-club-4.png",
+       "photo": "fpl-449434.png",
+       "price": 6.1
+      },
+      "out": {
+       "name": "E.Le F\u00e9e",
+       "pos": "MID",
+       "club": "SUN",
+       "badge": "fpl-club-56.png",
+       "photo": "fpl-484420.png",
+       "price": 5.9
+      }
+     },
+     {
+      "w": 4,
+      "at": "2026-09-11T09:24:01.410813Z",
+      "in": {
+       "name": "Mitchell",
+       "pos": "DEF",
+       "club": "CRY",
+       "badge": "fpl-club-31.png",
+       "photo": "fpl-244723.png",
+       "price": 4.5
+      },
+      "out": {
+       "name": "Palestra",
+       "pos": "DEF",
+       "club": "CHE",
+       "badge": "fpl-club-8.png",
+       "photo": "fpl-620109.png",
+       "price": 5.4
+      }
+     }
+    ],
+    "squad": [
+     {
+      "id": 385,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Trafford",
+      "photo": "fpl-432720.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "GK",
+      "club": "LEE",
+      "opponent": "FUL (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 3.8,
+       "perGame": 5.1,
+       "price": 5.2,
+       "priceMove": 0.0,
+       "owned": 11.0,
+       "in": 212,
+       "out": 115,
+       "yellows": 0,
+       "seasonMinutes": 1350,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "AVL",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-26T12:30:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "HUL",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-29T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "EVE",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-01T20:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "MCI",
+         "home": true,
+         "diff": 4,
+         "kickoff": "2027-01-06T20:15:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "TOT",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2027-01-17T16:30:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 4,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Gabriel",
+      "photo": "fpl-226597.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "DEF",
+      "club": "ARS",
+      "opponent": "MUN (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-20T16:30:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 2.7,
+       "perGame": 5.5,
+       "price": 8.3,
+       "priceMove": 0.0,
+       "owned": 30.2,
+       "in": 654,
+       "out": 135,
+       "yellows": 2,
+       "seasonMinutes": 1350,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "CRY",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-27T19:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "FUL",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-30T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "IPS",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-02T15:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "BRE",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "HUL",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2027-01-16T15:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 334,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Muharemovi\u0107",
+      "photo": "fpl-522047.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "DEF",
+      "club": "LEE",
+      "opponent": "FUL (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 3.8,
+       "perGame": 5.3,
+       "price": 5.4,
+       "priceMove": 0.0,
+       "owned": 14.5,
+       "in": 533,
+       "out": 104,
+       "yellows": 1,
+       "seasonMinutes": 1350,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "AVL",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-26T12:30:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "HUL",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-29T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "EVE",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-01T20:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "MCI",
+         "home": true,
+         "diff": 4,
+         "kickoff": "2027-01-06T20:15:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "TOT",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2027-01-17T16:30:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 115,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "De Cuyper",
+      "photo": "fpl-465730.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "DEF",
+      "club": "BHA",
+      "opponent": "IPS (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 2.7,
+       "perGame": 6.1,
+       "price": 5.7,
+       "priceMove": 0.0,
+       "owned": 54.2,
+       "in": 426,
+       "out": 115,
+       "yellows": 4,
+       "seasonMinutes": 1228,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "FUL",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-26T15:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "TOT",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-29T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "MUN",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-02T12:30:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "BOU",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "BRE",
+         "home": false,
+         "diff": 4,
+         "kickoff": "2027-01-18T20:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 60,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Hill",
+      "photo": "fpl-463981.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "DEF",
+      "club": "BOU",
+      "opponent": "COV (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 5.8,
+       "perGame": 5.1,
+       "price": 5.9,
+       "priceMove": 0.0,
+       "owned": 13.0,
+       "in": 713,
+       "out": 107,
+       "yellows": 1,
+       "seasonMinutes": 1350,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "TOT",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-26T15:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "CRY",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-30T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "AVL",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-02T17:30:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "BHA",
+         "home": false,
+         "diff": 4,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "IPS",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-17T14:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 453,
+      "credit": {
+       "minutes": 1
+      },
+      "drivers": [
+       {
+        "label": "minutes",
+        "points": 1
+       }
+      ],
+      "name": "Barnes",
+      "photo": "fpl-201666.png",
+      "score": "1-0",
+      "matchMinute": 5,
+      "pos": "MID",
+      "club": "NEW",
+      "opponent": "BRE (A)",
+      "points": 1,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 5,
+      "state": "live",
+      "kickoff": "2026-12-19T12:30:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 3,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 6.2,
+       "perGame": 5.1,
+       "price": 6.5,
+       "priceMove": 0.0,
+       "owned": 23.0,
+       "in": 555,
+       "out": 1185,
+       "yellows": 1,
+       "seasonMinutes": 1325,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "MCI",
+         "home": true,
+         "diff": 4,
+         "kickoff": "2026-12-26T20:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "NFO",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2026-12-30T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "CHE",
+         "home": false,
+         "diff": 4,
+         "kickoff": "2027-01-03T14:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "MUN",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2027-01-07T20:00:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "FUL",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-16T15:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 95,
+      "credit": {
+       "minutes": 1,
+       "goals_scored": 5
+      },
+      "drivers": [
+       {
+        "label": "goals",
+        "points": 5
+       },
+       {
+        "label": "minutes",
+        "points": 1
+       }
+      ],
+      "name": "O.Dango",
+      "photo": "fpl-533463.png",
+      "score": "1-0",
+      "matchMinute": 5,
+      "pos": "MID",
+      "club": "BRE",
+      "opponent": "NEW (H)",
+      "points": 6,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 5,
+      "state": "live",
+      "kickoff": "2026-12-19T12:30:00Z",
+      "goals": 1,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 26,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 6.0,
+       "perGame": 3.9,
+       "price": 6.3,
+       "priceMove": 0.0,
+       "owned": 2.9,
+       "in": 514,
+       "out": 28,
+       "yellows": 0,
+       "seasonMinutes": 835,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "IPS",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-26T15:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "COV",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-30T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "CRY",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-02T15:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "ARS",
+         "home": false,
+         "diff": 5,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "BHA",
+         "home": true,
+         "diff": 4,
+         "kickoff": "2027-01-18T20:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 127,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Gomez",
+      "photo": "fpl-514254.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "MID",
+      "club": "BHA",
+      "opponent": "IPS (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 3.7,
+       "perGame": 4.9,
+       "price": 5.0,
+       "priceMove": 0.0,
+       "owned": 4.7,
+       "in": 146,
+       "out": 68,
+       "yellows": 0,
+       "seasonMinutes": 1265,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "FUL",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-26T15:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "TOT",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-29T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "MUN",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-02T12:30:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "BOU",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "BRE",
+         "home": false,
+         "diff": 4,
+         "kickoff": "2027-01-18T20:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 68,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Tavernier",
+      "photo": "fpl-201658.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "MID",
+      "club": "BOU",
+      "opponent": "COV (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 2,
+      "captain": true,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 3.8,
+       "perGame": 5.4,
+       "price": 6.9,
+       "priceMove": 0.0,
+       "owned": 37.9,
+       "in": 440,
+       "out": 623,
+       "yellows": 4,
+       "seasonMinutes": 1194,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "TOT",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-26T15:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "CRY",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-30T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "AVL",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-02T17:30:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "BHA",
+         "home": false,
+         "diff": 4,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "IPS",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-17T14:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 106,
+      "credit": {
+       "minutes": 1,
+       "assists": 3
+      },
+      "drivers": [
+       {
+        "label": "assists",
+        "points": 3
+       },
+       {
+        "label": "minutes",
+        "points": 1
+       }
+      ],
+      "name": "Thiago",
+      "photo": "fpl-502500.png",
+      "score": "1-0",
+      "matchMinute": 5,
+      "pos": "FWD",
+      "club": "BRE",
+      "opponent": "NEW (H)",
+      "points": 4,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 5,
+      "state": "live",
+      "kickoff": "2026-12-19T12:30:00Z",
+      "goals": 0,
+      "assists": 1,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 16,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": "2026-11-08T14:30:09.097484Z",
+       "chance": 100,
+       "form": 2.0,
+       "perGame": 3.2,
+       "price": 7.8,
+       "priceMove": 0.0,
+       "owned": 7.8,
+       "in": 711,
+       "out": 74,
+       "yellows": 4,
+       "seasonMinutes": 1008,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "IPS",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-26T15:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "COV",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-30T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "CRY",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-02T15:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "ARS",
+         "home": false,
+         "diff": 5,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "BHA",
+         "home": true,
+         "diff": 4,
+         "kickoff": "2027-01-18T20:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 79,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Evanilson",
+      "photo": "fpl-444102.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "FWD",
+      "club": "BOU",
+      "opponent": "COV (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": true,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 3.2,
+       "perGame": 5.3,
+       "price": 6.8,
+       "priceMove": 0.0,
+       "owned": 33.5,
+       "in": 642,
+       "out": 695,
+       "yellows": 1,
+       "seasonMinutes": 1250,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "TOT",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-26T15:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "CRY",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-30T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "AVL",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-02T17:30:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "BHA",
+         "home": false,
+         "diff": 4,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "IPS",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-17T14:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 496,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Kinsky",
+      "photo": "fpl-485055.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "GK",
+      "club": "TOT",
+      "opponent": "LIV (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 0,
+      "captain": false,
+      "vice": false,
+      "bench": true,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-19T17:30:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 3.2,
+       "perGame": 3.9,
+       "price": 4.5,
+       "priceMove": 0.0,
+       "owned": 16.7,
+       "in": 59,
+       "out": 256,
+       "yellows": 0,
+       "seasonMinutes": 1350,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "BOU",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2026-12-26T15:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "BHA",
+         "home": true,
+         "diff": 4,
+         "kickoff": "2026-12-29T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "MCI",
+         "home": false,
+         "diff": 5,
+         "kickoff": "2027-01-03T16:30:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "FUL",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2027-01-06T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "LEE",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-17T16:30:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 411,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Haaland",
+      "photo": "fpl-223094.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "FWD",
+      "club": "MCI",
+      "opponent": "HUL (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 0,
+      "captain": false,
+      "vice": false,
+      "bench": true,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": "2026-10-19T13:00:10.543876Z",
+       "chance": 100,
+       "form": 5.2,
+       "perGame": 6.7,
+       "price": 15.8,
+       "priceMove": 0.0,
+       "owned": 78.5,
+       "in": 288,
+       "out": 149,
+       "yellows": 0,
+       "seasonMinutes": 1339,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "NEW",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-26T20:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "EVE",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-29T20:15:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "TOT",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-03T16:30:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "LEE",
+         "home": false,
+         "diff": 4,
+         "kickoff": "2027-01-06T20:15:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "NFO",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-16T15:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 87,
+      "credit": {
+       "minutes": 1
+      },
+      "drivers": [
+       {
+        "label": "minutes",
+        "points": 1
+       }
+      ],
+      "name": "Ajer",
+      "photo": "fpl-191866.png",
+      "score": "1-0",
+      "matchMinute": 5,
+      "pos": "DEF",
+      "club": "BRE",
+      "opponent": "NEW (H)",
+      "points": 1,
+      "bonus": 0,
+      "multiplier": 0,
+      "captain": false,
+      "vice": false,
+      "bench": true,
+      "minutes": 5,
+      "state": "live",
+      "kickoff": "2026-12-19T12:30:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 3,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": "2026-12-12T14:30:05.953302Z",
+       "chance": 100,
+       "form": 4.2,
+       "perGame": 4.5,
+       "price": 4.7,
+       "priceMove": 0.0,
+       "owned": 6.0,
+       "in": 468,
+       "out": 81,
+       "yellows": 3,
+       "seasonMinutes": 1264,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "IPS",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-26T15:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "COV",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-30T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "CRY",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-02T15:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "ARS",
+         "home": false,
+         "diff": 5,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "BHA",
+         "home": true,
+         "diff": 4,
+         "kickoff": "2027-01-18T20:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 366,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Wirtz",
+      "photo": "fpl-494595.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "MID",
+      "club": "LIV",
+      "opponent": "TOT (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 0,
+      "captain": false,
+      "vice": false,
+      "bench": true,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-19T17:30:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": "2026-10-25T17:00:09.888666Z",
+       "chance": 100,
+       "form": 6.0,
+       "perGame": 5.5,
+       "price": 8.1,
+       "priceMove": 0.0,
+       "owned": 36.9,
+       "in": 816,
+       "out": 318,
+       "yellows": 1,
+       "seasonMinutes": 1231,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "HUL",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-26T17:30:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "AVL",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-30T20:15:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "COV",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-02T15:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "SUN",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2027-01-05T20:15:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "CRY",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-16T15:00:00Z"
+        }
+       ]
+      }
+     }
+    ],
+    "playersPlayed": 0,
+    "playersLive": 3,
+    "playersLeft": 8
+   },
+   {
+    "game": "FPL",
+    "id": 1676775,
+    "name": "Work Squad",
+    "manager": "Tom Dinneweth",
+    "gwPoints": 0,
+    "hit": 0,
+    "benchPoints": 1,
+    "totalPoints": 876,
+    "overallRank": 1530885,
+    "gwRank": 3843063,
+    "overallMove": {
+     "from": 1530885,
+     "to": 1530885,
+     "delta": 0,
+     "basis": "GW15"
+    },
+    "weekMove": {
+     "from": 17449,
+     "to": 3843063,
+     "delta": -3825614,
+     "basis": "GW14"
+    },
+    "chip": null,
+    "transfersMade": 1,
+    "autoSubs": 0,
+    "freeTransfers": 2,
+    "chipsPlayed": [
+     {
+      "name": "wildcard",
+      "w": 6
+     },
+     {
+      "name": "freehit",
+      "w": 13
+     },
+     {
+      "name": "bboost",
+      "w": 14
+     }
+    ],
+    "value": 102.8,
+    "bank": 1.1,
+    "history": [
+     {
+      "w": 1,
+      "pts": 63,
+      "total": 63,
+      "rank": 1282719,
+      "overall": 1282717,
+      "bench": 8
+     },
+     {
+      "w": 2,
+      "pts": 66,
+      "total": 129,
+      "rank": 7831950,
+      "overall": 4821999,
+      "bench": 0
+     },
+     {
+      "w": 3,
+      "pts": 52,
+      "total": 181,
+      "rank": 4898915,
+      "overall": 4732666,
+      "bench": 3
+     },
+     {
+      "w": 4,
+      "pts": 47,
+      "total": 228,
+      "rank": 9956418,
+      "overall": 6683112,
+      "bench": 18
+     },
+     {
+      "w": 5,
+      "pts": 41,
+      "total": 269,
+      "rank": 7861017,
+      "overall": 7088994,
+      "bench": 16
+     },
+     {
+      "w": 6,
+      "pts": 52,
+      "total": 321,
+      "rank": 7223801,
+      "overall": 7134778,
+      "bench": 8
+     },
+     {
+      "w": 7,
+      "pts": 90,
+      "total": 411,
+      "rank": 81304,
+      "overall": 5012103,
+      "bench": 6
+     },
+     {
+      "w": 8,
+      "pts": 50,
+      "total": 461,
+      "rank": 3811912,
+      "overall": 4736662,
+      "bench": 10
+     },
+     {
+      "w": 9,
+      "pts": 38,
+      "total": 499,
+      "rank": 8447649,
+      "overall": 5269094,
+      "bench": 19
+     },
+     {
+      "w": 10,
+      "pts": 77,
+      "total": 576,
+      "rank": 507734,
+      "overall": 4064956,
+      "bench": 13
+     },
+     {
+      "w": 11,
+      "pts": 46,
+      "total": 622,
+      "rank": 1447694,
+      "overall": 3529761,
+      "bench": 14
+     },
+     {
+      "w": 12,
+      "pts": 62,
+      "total": 684,
+      "rank": 825728,
+      "overall": 2872399,
+      "bench": 1
+     },
+     {
+      "w": 13,
+      "pts": 43,
+      "total": 727,
+      "rank": 5798417,
+      "overall": 3034580,
+      "bench": 11
+     },
+     {
+      "w": 14,
+      "pts": 91,
+      "total": 814,
+      "rank": 17449,
+      "overall": 1492986,
+      "bench": 0
+     },
+     {
+      "w": 15,
+      "pts": 62,
+      "total": 876,
+      "rank": 3843063,
+      "overall": 1530885,
+      "bench": 20
+     },
+     {
+      "w": 16,
+      "pts": 0,
+      "total": 876,
+      "rank": null,
+      "overall": 1530885,
+      "bench": 0
+     }
+    ],
+    "transfers": [
+     {
+      "w": 16,
+      "at": "2026-12-18T11:50:26.507092Z",
+      "in": {
+       "name": "Havertz",
+       "pos": "FWD",
+       "club": "ARS",
+       "badge": "fpl-club-3.png",
+       "photo": "fpl-219847.png",
+       "price": 7.4
+      },
+      "out": {
+       "name": "Calvert-Lewin",
+       "pos": "FWD",
+       "club": "LEE",
+       "badge": "fpl-club-2.png",
+       "photo": "fpl-177815.png",
+       "price": 6.2
+      }
+     },
+     {
+      "w": 14,
+      "at": "2026-12-04T14:14:15.575603Z",
+      "in": {
+       "name": "Dewsbury-Hall",
+       "pos": "MID",
+       "club": "EVE",
+       "badge": "fpl-club-11.png",
+       "photo": "fpl-215413.png",
+       "price": 6.7
+      },
+      "out": {
+       "name": "Rice",
+       "pos": "MID",
+       "club": "ARS",
+       "badge": "fpl-club-3.png",
+       "photo": "fpl-204480.png",
+       "price": 7.4
+      }
+     },
+     {
+      "w": 14,
+      "at": "2026-12-04T14:10:07.404144Z",
+      "in": {
+       "name": "Thiaw",
+       "pos": "DEF",
+       "club": "NEW",
+       "badge": "fpl-club-4.png",
+       "photo": "fpl-465642.png",
+       "price": 4.9
+      },
+      "out": {
+       "name": "Egan",
+       "pos": "DEF",
+       "club": "HUL",
+       "badge": "fpl-club-88.png",
+       "photo": "fpl-108416.png",
+       "price": 4.0
+      }
+     },
+     {
+      "w": 14,
+      "at": "2026-12-04T14:08:23.937768Z",
+      "in": {
+       "name": "Calvert-Lewin",
+       "pos": "FWD",
+       "club": "LEE",
+       "badge": "fpl-club-2.png",
+       "photo": "fpl-177815.png",
+       "price": 6.1
+      },
+      "out": {
+       "name": "Kostoulas",
+       "pos": "FWD",
+       "club": "BHA",
+       "badge": "fpl-club-36.png",
+       "photo": "fpl-647850.png",
+       "price": 5.6
+      }
+     },
+     {
+      "w": 13,
+      "at": "2026-11-30T08:55:41.217367Z",
+      "in": {
+       "name": "Delap",
+       "pos": "FWD",
+       "club": "NFO",
+       "badge": "fpl-club-17.png",
+       "photo": "fpl-463034.png",
+       "price": 5.3
+      },
+      "out": {
+       "name": "Haaland",
+       "pos": "FWD",
+       "club": "MCI",
+       "badge": "fpl-club-43.png",
+       "photo": "fpl-223094.png",
+       "price": 15.6
+      }
+     },
+     {
+      "w": 13,
+      "at": "2026-11-30T08:55:41.217260Z",
+      "in": {
+       "name": "Isak",
+       "pos": "FWD",
+       "club": "LIV",
+       "badge": "fpl-club-14.png",
+       "photo": "fpl-219168.png",
+       "price": 9.4
+      },
+      "out": {
+       "name": "Barry",
+       "pos": "FWD",
+       "club": "EVE",
+       "badge": "fpl-club-11.png",
+       "photo": "fpl-586309.png",
+       "price": 5.7
+      }
+     },
+     {
+      "w": 13,
+      "at": "2026-11-30T08:55:41.217144Z",
+      "in": {
+       "name": "Emegha",
+       "pos": "FWD",
+       "club": "CHE",
+       "badge": "fpl-club-8.png",
+       "photo": "fpl-503037.png",
+       "price": 4.9
+      },
+      "out": {
+       "name": "Kostoulas",
+       "pos": "FWD",
+       "club": "BHA",
+       "badge": "fpl-club-36.png",
+       "photo": "fpl-647850.png",
+       "price": 5.6
+      }
+     },
+     {
+      "w": 13,
+      "at": "2026-11-30T08:55:41.217037Z",
+      "in": {
+       "name": "Enciso",
+       "pos": "MID",
+       "club": "IPS",
+       "badge": "fpl-club-40.png",
+       "photo": "fpl-474120.png",
+       "price": 5.5
+      },
+      "out": {
+       "name": "Manzambi",
+       "pos": "MID",
+       "club": "AVL",
+       "badge": "fpl-club-7.png",
+       "photo": "fpl-614071.png",
+       "price": 6.0
+      }
+     },
+     {
+      "w": 13,
+      "at": "2026-11-30T08:55:41.216929Z",
+      "in": {
+       "name": "Alysson",
+       "pos": "MID",
+       "club": "AVL",
+       "badge": "fpl-club-7.png",
+       "photo": "fpl-653481.png",
+       "price": 4.9
+      },
+      "out": {
+       "name": "Rice",
+       "pos": "MID",
+       "club": "ARS",
+       "badge": "fpl-club-3.png",
+       "photo": "fpl-204480.png",
+       "price": 7.4
+      }
+     },
+     {
+      "w": 13,
+      "at": "2026-11-30T08:55:41.216823Z",
+      "in": {
+       "name": "Pedro Porro",
+       "pos": "DEF",
+       "club": "TOT",
+       "badge": "fpl-club-6.png",
+       "photo": "fpl-441164.png",
+       "price": 5.3
+      },
+      "out": {
+       "name": "Silva",
+       "pos": "DEF",
+       "club": "BOU",
+       "badge": "fpl-club-91.png",
+       "photo": "fpl-483067.png",
+       "price": 5.1
+      }
+     },
+     {
+      "w": 13,
+      "at": "2026-11-30T08:55:41.216702Z",
+      "in": {
+       "name": "Thiaw",
+       "pos": "DEF",
+       "club": "NEW",
+       "badge": "fpl-club-4.png",
+       "photo": "fpl-465642.png",
+       "price": 4.9
+      },
+      "out": {
+       "name": "Vuskovic",
+       "pos": "DEF",
+       "club": "BHA",
+       "badge": "fpl-club-36.png",
+       "photo": "fpl-610799.png",
+       "price": 5.2
+      }
+     },
+     {
+      "w": 13,
+      "at": "2026-11-30T08:55:41.216569Z",
+      "in": {
+       "name": "Jacquet",
+       "pos": "DEF",
+       "club": "LIV",
+       "badge": "fpl-club-14.png",
+       "photo": "fpl-606702.png",
+       "price": 5.1
+      },
+      "out": {
+       "name": "Egan",
+       "pos": "DEF",
+       "club": "HUL",
+       "badge": "fpl-club-88.png",
+       "photo": "fpl-108416.png",
+       "price": 4.0
+      }
+     },
+     {
+      "w": 13,
+      "at": "2026-11-30T08:55:41.216454Z",
+      "in": {
+       "name": "Hill",
+       "pos": "DEF",
+       "club": "BOU",
+       "badge": "fpl-club-91.png",
+       "photo": "fpl-463981.png",
+       "price": 5.7
+      },
+      "out": {
+       "name": "De Cuyper",
+       "pos": "DEF",
+       "club": "BHA",
+       "badge": "fpl-club-36.png",
+       "photo": "fpl-465730.png",
+       "price": 5.5
+      }
+     },
+     {
+      "w": 13,
+      "at": "2026-11-30T08:55:41.216342Z",
+      "in": {
+       "name": "Van Hecke",
+       "pos": "DEF",
+       "club": "TOT",
+       "badge": "fpl-club-6.png",
+       "photo": "fpl-469142.png",
+       "price": 5.3
+      },
+      "out": {
+       "name": "Calafiori",
+       "pos": "DEF",
+       "club": "ARS",
+       "badge": "fpl-club-3.png",
+       "photo": "fpl-466075.png",
+       "price": 5.7
+      }
+     },
+     {
+      "w": 13,
+      "at": "2026-11-30T08:55:41.216222Z",
+      "in": {
+       "name": "Walton",
+       "pos": "GK",
+       "club": "IPS",
+       "badge": "fpl-club-40.png",
+       "photo": "fpl-108813.png",
+       "price": 4.4
+      },
+      "out": {
+       "name": "Tzolakis",
+       "pos": "GK",
+       "club": "HUL",
+       "badge": "fpl-club-88.png",
+       "photo": "fpl-473284.png",
+       "price": 4.7
+      }
+     },
+     {
+      "w": 13,
+      "at": "2026-11-30T08:55:41.216055Z",
+      "in": {
+       "name": "Kinsky",
+       "pos": "GK",
+       "club": "TOT",
+       "badge": "fpl-club-6.png",
+       "photo": "fpl-485055.png",
+       "price": 4.5
+      },
+      "out": {
+       "name": "Trafford",
+       "pos": "GK",
+       "club": "LEE",
+       "badge": "fpl-club-2.png",
+       "photo": "fpl-432720.png",
+       "price": 5.0
+      }
+     },
+     {
+      "w": 11,
+      "at": "2026-11-19T15:16:23.951417Z",
+      "in": {
+       "name": "Wirtz",
+       "pos": "MID",
+       "club": "LIV",
+       "badge": "fpl-club-14.png",
+       "photo": "fpl-494595.png",
+       "price": 7.2
+      },
+      "out": {
+       "name": "Foden",
+       "pos": "MID",
+       "club": "MCI",
+       "badge": "fpl-club-43.png",
+       "photo": "fpl-209244.png",
+       "price": 6.8
+      }
+     },
+     {
+      "w": 11,
+      "at": "2026-11-19T15:16:23.948201Z",
+      "in": {
+       "name": "De Cuyper",
+       "pos": "DEF",
+       "club": "BHA",
+       "badge": "fpl-club-36.png",
+       "photo": "fpl-465730.png",
+       "price": 5.5
+      },
+      "out": {
+       "name": "Hall",
+       "pos": "DEF",
+       "club": "NEW",
+       "badge": "fpl-club-4.png",
+       "photo": "fpl-487838.png",
+       "price": 5.1
+      }
+     },
+     {
+      "w": 10,
+      "at": "2026-11-05T21:04:20.716558Z",
+      "in": {
+       "name": "Rice",
+       "pos": "MID",
+       "club": "ARS",
+       "badge": "fpl-club-3.png",
+       "photo": "fpl-204480.png",
+       "price": 7.4
+      },
+      "out": {
+       "name": "Gibbs-White",
+       "pos": "MID",
+       "club": "NFO",
+       "badge": "fpl-club-17.png",
+       "photo": "fpl-222531.png",
+       "price": 7.8
+      }
+     },
+     {
+      "w": 10,
+      "at": "2026-11-05T21:04:20.711814Z",
+      "in": {
+       "name": "Silva",
+       "pos": "DEF",
+       "club": "BOU",
+       "badge": "fpl-club-91.png",
+       "photo": "fpl-483067.png",
+       "price": 5.1
+      },
+      "out": {
+       "name": "Gvardiol",
+       "pos": "DEF",
+       "club": "MCI",
+       "badge": "fpl-club-43.png",
+       "photo": "fpl-477424.png",
+       "price": 5.7
+      }
+     },
+     {
+      "w": 8,
+      "at": "2026-10-23T07:21:50.249092Z",
+      "in": {
+       "name": "Foden",
+       "pos": "MID",
+       "club": "MCI",
+       "badge": "fpl-club-43.png",
+       "photo": "fpl-209244.png",
+       "price": 6.8
+      },
+      "out": {
+       "name": "Saka",
+       "pos": "MID",
+       "club": "ARS",
+       "badge": "fpl-club-3.png",
+       "photo": "fpl-223340.png",
+       "price": 9.6
+      }
+     },
+     {
+      "w": 6,
+      "at": "2026-10-09T22:18:39.776562Z",
+      "in": {
+       "name": "Barry",
+       "pos": "FWD",
+       "club": "EVE",
+       "badge": "fpl-club-11.png",
+       "photo": "fpl-586309.png",
+       "price": 5.7
+      },
+      "out": {
+       "name": "Igor Jesus",
+       "pos": "FWD",
+       "club": "NFO",
+       "badge": "fpl-club-17.png",
+       "photo": "fpl-482973.png",
+       "price": 5.8
+      }
+     },
+     {
+      "w": 6,
+      "at": "2026-10-09T22:18:39.776452Z",
+      "in": {
+       "name": "Kostoulas",
+       "pos": "FWD",
+       "club": "BHA",
+       "badge": "fpl-club-36.png",
+       "photo": "fpl-647850.png",
+       "price": 5.6
+      },
+      "out": {
+       "name": "Walle Egeli",
+       "pos": "FWD",
+       "club": "IPS",
+       "badge": "fpl-club-40.png",
+       "photo": "fpl-557012.png",
+       "price": 4.5
+      }
+     },
+     {
+      "w": 6,
+      "at": "2026-10-09T22:18:39.776354Z",
+      "in": {
+       "name": "Manzambi",
+       "pos": "MID",
+       "club": "AVL",
+       "badge": "fpl-club-7.png",
+       "photo": "fpl-614071.png",
+       "price": 5.9
+      },
+      "out": {
+       "name": "Tzolis",
+       "pos": "MID",
+       "club": "ARS",
+       "badge": "fpl-club-3.png",
+       "photo": "fpl-439509.png",
+       "price": 6.3
+      }
+     },
+     {
+      "w": 6,
+      "at": "2026-10-09T22:18:39.776253Z",
+      "in": {
+       "name": "Tavernier",
+       "pos": "MID",
+       "club": "BOU",
+       "badge": "fpl-club-91.png",
+       "photo": "fpl-201658.png",
+       "price": 6.1
+      },
+      "out": {
+       "name": "Szoboszlai",
+       "pos": "MID",
+       "club": "LIV",
+       "badge": "fpl-club-14.png",
+       "photo": "fpl-424876.png",
+       "price": 6.9
+      }
+     },
+     {
+      "w": 6,
+      "at": "2026-10-09T22:18:39.776139Z",
+      "in": {
+       "name": "Rogers",
+       "pos": "MID",
+       "club": "CHE",
+       "badge": "fpl-club-8.png",
+       "photo": "fpl-244850.png",
+       "price": 7.8
+      },
+      "out": {
+       "name": "Palmer",
+       "pos": "MID",
+       "club": "CHE",
+       "badge": "fpl-club-8.png",
+       "photo": "fpl-244851.png",
+       "price": 9.6
+      }
+     },
+     {
+      "w": 6,
+      "at": "2026-10-09T22:18:39.776034Z",
+      "in": {
+       "name": "Saka",
+       "pos": "MID",
+       "club": "ARS",
+       "badge": "fpl-club-3.png",
+       "photo": "fpl-223340.png",
+       "price": 9.6
+      },
+      "out": {
+       "name": "\u00d8degaard",
+       "pos": "MID",
+       "club": "ARS",
+       "badge": "fpl-club-3.png",
+       "photo": "fpl-184029.png",
+       "price": 6.6
+      }
+     },
+     {
+      "w": 6,
+      "at": "2026-10-09T22:18:39.775925Z",
+      "in": {
+       "name": "Egan",
+       "pos": "DEF",
+       "club": "HUL",
+       "badge": "fpl-club-88.png",
+       "photo": "fpl-108416.png",
+       "price": 4.1
+      },
+      "out": {
+       "name": "N.Williams",
+       "pos": "DEF",
+       "club": "NFO",
+       "badge": "fpl-club-17.png",
+       "photo": "fpl-215136.png",
+       "price": 5.0
+      }
+     },
+     {
+      "w": 6,
+      "at": "2026-10-09T22:18:39.775793Z",
+      "in": {
+       "name": "Gvardiol",
+       "pos": "DEF",
+       "club": "MCI",
+       "badge": "fpl-club-43.png",
+       "photo": "fpl-477424.png",
+       "price": 5.7
+      },
+      "out": {
+       "name": "Truffert",
+       "pos": "DEF",
+       "club": "BOU",
+       "badge": "fpl-club-91.png",
+       "photo": "fpl-494521.png",
+       "price": 5.4
+      }
+     },
+     {
+      "w": 6,
+      "at": "2026-10-09T22:18:39.775665Z",
+      "in": {
+       "name": "Trafford",
+       "pos": "GK",
+       "club": "LEE",
+       "badge": "fpl-club-2.png",
+       "photo": "fpl-432720.png",
+       "price": 5.0
+      },
+      "out": {
+       "name": "Verbruggen",
+       "pos": "GK",
+       "club": "BHA",
+       "badge": "fpl-club-36.png",
+       "photo": "fpl-489639.png",
+       "price": 4.5
+      }
+     },
+     {
+      "w": 6,
+      "at": "2026-10-09T22:18:39.775499Z",
+      "in": {
+       "name": "Tzolakis",
+       "pos": "GK",
+       "club": "HUL",
+       "badge": "fpl-club-88.png",
+       "photo": "fpl-473284.png",
+       "price": 4.7
+      },
+      "out": {
+       "name": "Kelleher",
+       "pos": "GK",
+       "club": "BRE",
+       "badge": "fpl-club-94.png",
+       "photo": "fpl-200720.png",
+       "price": 5.0
+      }
+     },
+     {
+      "w": 5,
+      "at": "2026-09-18T12:35:03.644414Z",
+      "in": {
+       "name": "Gibbs-White",
+       "pos": "MID",
+       "club": "NFO",
+       "badge": "fpl-club-17.png",
+       "photo": "fpl-222531.png",
+       "price": 8.0
+      },
+      "out": {
+       "name": "Buend\u00eda",
+       "pos": "MID",
+       "club": "AVL",
+       "badge": "fpl-club-7.png",
+       "photo": "fpl-195546.png",
+       "price": 5.9
+      }
+     },
+     {
+      "w": 4,
+      "at": "2026-09-10T16:07:49.479153Z",
+      "in": {
+       "name": "Vuskovic",
+       "pos": "DEF",
+       "club": "BHA",
+       "badge": "fpl-club-36.png",
+       "photo": "fpl-610799.png",
+       "price": 5.0
+      },
+      "out": {
+       "name": "Senesi",
+       "pos": "DEF",
+       "club": "TOT",
+       "badge": "fpl-club-6.png",
+       "photo": "fpl-221466.png",
+       "price": 5.9
+      }
+     },
+     {
+      "w": 4,
+      "at": "2026-09-06T18:46:00.977862Z",
+      "in": {
+       "name": "Hall",
+       "pos": "DEF",
+       "club": "NEW",
+       "badge": "fpl-club-4.png",
+       "photo": "fpl-487838.png",
+       "price": 5.1
+      },
+      "out": {
+       "name": "Palestra",
+       "pos": "DEF",
+       "club": "CHE",
+       "badge": "fpl-club-8.png",
+       "photo": "fpl-620109.png",
+       "price": 5.4
+      }
+     },
+     {
+      "w": 2,
+      "at": "2026-08-24T08:20:13.225079Z",
+      "in": {
+       "name": "Tzolis",
+       "pos": "MID",
+       "club": "ARS",
+       "badge": "fpl-club-3.png",
+       "photo": "fpl-439509.png",
+       "price": 6.5
+      },
+      "out": {
+       "name": "Wirtz",
+       "pos": "MID",
+       "club": "LIV",
+       "badge": "fpl-club-14.png",
+       "photo": "fpl-494595.png",
+       "price": 7.5
+      }
+     }
+    ],
+    "squad": [
+     {
+      "id": 385,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Trafford",
+      "photo": "fpl-432720.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "GK",
+      "club": "LEE",
+      "opponent": "FUL (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 3.8,
+       "perGame": 5.1,
+       "price": 5.2,
+       "priceMove": 0.0,
+       "owned": 11.0,
+       "in": 212,
+       "out": 115,
+       "yellows": 0,
+       "seasonMinutes": 1350,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "AVL",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-26T12:30:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "HUL",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-29T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "EVE",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-01T20:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "MCI",
+         "home": true,
+         "diff": 4,
+         "kickoff": "2027-01-06T20:15:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "TOT",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2027-01-17T16:30:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 115,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "De Cuyper",
+      "photo": "fpl-465730.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "DEF",
+      "club": "BHA",
+      "opponent": "IPS (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 2,
+      "captain": true,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 2.7,
+       "perGame": 6.1,
+       "price": 5.7,
+       "priceMove": 0.0,
+       "owned": 54.2,
+       "in": 426,
+       "out": 115,
+       "yellows": 4,
+       "seasonMinutes": 1228,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "FUL",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-26T15:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "TOT",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-29T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "MUN",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-02T12:30:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "BOU",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "BRE",
+         "home": false,
+         "diff": 4,
+         "kickoff": "2027-01-18T20:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 504,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Vuskovic",
+      "photo": "fpl-610799.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "DEF",
+      "club": "BHA",
+      "opponent": "IPS (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": "2026-11-29T15:30:06.190202Z",
+       "chance": 100,
+       "form": 3.2,
+       "perGame": 5.9,
+       "price": 5.6,
+       "priceMove": 0.0,
+       "owned": 14.5,
+       "in": 558,
+       "out": 110,
+       "yellows": 2,
+       "seasonMinutes": 1290,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "FUL",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-26T15:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "TOT",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-29T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "MUN",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-02T12:30:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "BOU",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "BRE",
+         "home": false,
+         "diff": 4,
+         "kickoff": "2027-01-18T20:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 566,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Silva",
+      "photo": "fpl-483067.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "DEF",
+      "club": "BOU",
+      "opponent": "COV (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 4.0,
+       "perGame": 4.3,
+       "price": 5.2,
+       "priceMove": 0.0,
+       "owned": 7.3,
+       "in": 176,
+       "out": 77,
+       "yellows": 4,
+       "seasonMinutes": 1350,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "TOT",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-26T15:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "CRY",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-30T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "AVL",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-02T17:30:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "BHA",
+         "home": false,
+         "diff": 4,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "IPS",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-17T14:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 68,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Tavernier",
+      "photo": "fpl-201658.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "MID",
+      "club": "BOU",
+      "opponent": "COV (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 3.8,
+       "perGame": 5.4,
+       "price": 6.9,
+       "priceMove": 0.0,
+       "owned": 37.9,
+       "in": 440,
+       "out": 623,
+       "yellows": 4,
+       "seasonMinutes": 1194,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "TOT",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-26T15:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "CRY",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-30T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "AVL",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-02T17:30:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "BHA",
+         "home": false,
+         "diff": 4,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "IPS",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-17T14:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 40,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Rogers",
+      "photo": "fpl-244850.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "MID",
+      "club": "CHE",
+      "opponent": "AVL (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-21T20:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 3.7,
+       "perGame": 4.9,
+       "price": 8.0,
+       "priceMove": 0.0,
+       "owned": 41.9,
+       "in": 1207,
+       "out": 185,
+       "yellows": 3,
+       "seasonMinutes": 1330,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "COV",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-27T14:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "IPS",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-30T20:15:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "NEW",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-03T14:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "CRY",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2027-01-06T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "SUN",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-16T15:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 366,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Wirtz",
+      "photo": "fpl-494595.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "MID",
+      "club": "LIV",
+      "opponent": "TOT (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-19T17:30:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": "2026-10-25T17:00:09.888666Z",
+       "chance": 100,
+       "form": 6.0,
+       "perGame": 5.5,
+       "price": 8.1,
+       "priceMove": 0.0,
+       "owned": 36.9,
+       "in": 816,
+       "out": 318,
+       "yellows": 1,
+       "seasonMinutes": 1231,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "HUL",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-26T17:30:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "AVL",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-30T20:15:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "COV",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-02T15:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "SUN",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2027-01-05T20:15:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "CRY",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-16T15:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 53,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Manzambi",
+      "photo": "fpl-614071.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "MID",
+      "club": "AVL",
+      "opponent": "CHE (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-21T20:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": "2026-11-12T13:00:05.872260Z",
+       "chance": 100,
+       "form": 4.0,
+       "perGame": 5.3,
+       "price": 6.2,
+       "priceMove": 0.0,
+       "owned": 8.2,
+       "in": 200,
+       "out": 304,
+       "yellows": 2,
+       "seasonMinutes": 794,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "LEE",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2026-12-26T12:30:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "LIV",
+         "home": true,
+         "diff": 4,
+         "kickoff": "2026-12-30T20:15:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "BOU",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2027-01-02T17:30:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "EVE",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "MUN",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-16T17:30:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 26,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Havertz",
+      "photo": "fpl-219847.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "FWD",
+      "club": "ARS",
+      "opponent": "MUN (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": true,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-20T16:30:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": "2026-09-24T22:00:09.120308Z",
+       "chance": 100,
+       "form": 3.7,
+       "perGame": 3.8,
+       "price": 7.4,
+       "priceMove": 0.0,
+       "owned": 6.3,
+       "in": 312,
+       "out": 117,
+       "yellows": 1,
+       "seasonMinutes": 1057,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "CRY",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-27T19:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "FUL",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-30T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "IPS",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-02T15:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "BRE",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "HUL",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2027-01-16T15:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 411,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Haaland",
+      "photo": "fpl-223094.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "FWD",
+      "club": "MCI",
+      "opponent": "HUL (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": "2026-10-19T13:00:10.543876Z",
+       "chance": 100,
+       "form": 5.2,
+       "perGame": 6.7,
+       "price": 15.8,
+       "priceMove": 0.0,
+       "owned": 78.5,
+       "in": 288,
+       "out": 149,
+       "yellows": 0,
+       "seasonMinutes": 1339,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "NEW",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-26T20:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "EVE",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2026-12-29T20:15:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "TOT",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-03T16:30:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "LEE",
+         "home": false,
+         "diff": 4,
+         "kickoff": "2027-01-06T20:15:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "NFO",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-16T15:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 249,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Barry",
+      "photo": "fpl-586309.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "FWD",
+      "club": "EVE",
+      "opponent": "NFO (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 3.2,
+       "perGame": 4.9,
+       "price": 5.7,
+       "priceMove": 0.0,
+       "owned": 11.3,
+       "in": 615,
+       "out": 273,
+       "yellows": 0,
+       "seasonMinutes": 1242,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "SUN",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2026-12-26T15:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "MCI",
+         "home": true,
+         "diff": 4,
+         "kickoff": "2026-12-29T20:15:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "LEE",
+         "home": false,
+         "diff": 4,
+         "kickoff": "2027-01-01T20:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "AVL",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "COV",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2027-01-16T12:30:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 572,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Tzolakis",
+      "photo": "fpl-473284.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "GK",
+      "club": "HUL",
+      "opponent": "MCI (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 0,
+      "captain": false,
+      "vice": false,
+      "bench": true,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 5.8,
+       "perGame": 5.6,
+       "price": 4.7,
+       "priceMove": 0.0,
+       "owned": 14.6,
+       "in": 349,
+       "out": 86,
+       "yellows": 1,
+       "seasonMinutes": 1350,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "LIV",
+         "home": true,
+         "diff": 4,
+         "kickoff": "2026-12-26T17:30:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "LEE",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2026-12-29T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "SUN",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2027-01-02T15:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "NFO",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "ARS",
+         "home": true,
+         "diff": 4,
+         "kickoff": "2027-01-16T15:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 236,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Dewsbury-Hall",
+      "photo": "fpl-215413.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "MID",
+      "club": "EVE",
+      "opponent": "NFO (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 0,
+      "captain": false,
+      "vice": false,
+      "bench": true,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 3.5,
+       "perGame": 4.7,
+       "price": 6.7,
+       "priceMove": 0.0,
+       "owned": 6.9,
+       "in": 112,
+       "out": 156,
+       "yellows": 2,
+       "seasonMinutes": 1321,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "SUN",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2026-12-26T15:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "MCI",
+         "home": true,
+         "diff": 4,
+         "kickoff": "2026-12-29T20:15:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "LEE",
+         "home": false,
+         "diff": 4,
+         "kickoff": "2027-01-01T20:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "AVL",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "COV",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2027-01-16T12:30:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 445,
+      "credit": {
+       "minutes": 1
+      },
+      "drivers": [
+       {
+        "label": "minutes",
+        "points": 1
+       }
+      ],
+      "name": "Thiaw",
+      "photo": "fpl-465642.png",
+      "score": "1-0",
+      "matchMinute": 5,
+      "pos": "DEF",
+      "club": "NEW",
+      "opponent": "BRE (A)",
+      "points": 1,
+      "bonus": 0,
+      "multiplier": 0,
+      "captain": false,
+      "vice": false,
+      "bench": true,
+      "minutes": 5,
+      "state": "live",
+      "kickoff": "2026-12-19T12:30:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": -1,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": null,
+       "chance": null,
+       "form": 5.2,
+       "perGame": 3.3,
+       "price": 4.9,
+       "priceMove": 0.0,
+       "owned": 2.2,
+       "in": 83,
+       "out": 64,
+       "yellows": 1,
+       "seasonMinutes": 1169,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "MCI",
+         "home": true,
+         "diff": 4,
+         "kickoff": "2026-12-26T20:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "NFO",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2026-12-30T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "CHE",
+         "home": false,
+         "diff": 4,
+         "kickoff": "2027-01-03T14:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "MUN",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2027-01-07T20:00:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "FUL",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-16T15:00:00Z"
+        }
+       ]
+      }
+     },
+     {
+      "id": 8,
+      "credit": {
+       "minutes": 0
+      },
+      "drivers": [],
+      "name": "Calafiori",
+      "photo": "fpl-466075.png",
+      "score": null,
+      "matchMinute": null,
+      "pos": "DEF",
+      "club": "ARS",
+      "opponent": "MUN (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 0,
+      "captain": false,
+      "vice": false,
+      "bench": true,
+      "minutes": 0,
+      "state": "upcoming",
+      "kickoff": "2026-12-20T16:30:00Z",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "plan": {
+       "status": "a",
+       "news": "",
+       "newsAt": "2026-10-24T18:30:08.735545Z",
+       "chance": 100,
+       "form": 1.3,
+       "perGame": 4.6,
+       "price": 5.6,
+       "priceMove": 0.0,
+       "owned": 40.2,
+       "in": 263,
+       "out": 361,
+       "yellows": 1,
+       "seasonMinutes": 1032,
+       "next": [
+        {
+         "gw": 17,
+         "opp": "CRY",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-27T19:00:00Z"
+        },
+        {
+         "gw": 18,
+         "opp": "FUL",
+         "home": false,
+         "diff": 2,
+         "kickoff": "2026-12-30T19:30:00Z"
+        },
+        {
+         "gw": 19,
+         "opp": "IPS",
+         "home": true,
+         "diff": 2,
+         "kickoff": "2027-01-02T15:00:00Z"
+        },
+        {
+         "gw": 20,
+         "opp": "BRE",
+         "home": true,
+         "diff": 3,
+         "kickoff": "2027-01-05T19:30:00Z"
+        },
+        {
+         "gw": 21,
+         "opp": "HUL",
+         "home": false,
+         "diff": 3,
+         "kickoff": "2027-01-16T15:00:00Z"
+        }
+       ]
+      }
+     }
+    ],
+    "playersPlayed": 0,
+    "playersLive": 0,
+    "playersLeft": 11
+   }
+  ],
+  "anyLive": true
+ },
+ "pro": {
+  "week": 15,
+  "deadline": "2026-12-26T12:30:00.000Z",
+  "teams": [
+   {
+    "game": "PRO",
+    "id": 88109,
+    "name": "Unsung Heroes",
+    "gwPoints": 0,
+    "gwRank": 13507,
+    "weekMove": {
+     "from": 1369,
+     "to": 13507,
+     "delta": -12138,
+     "basis": "week 14"
+    },
+    "overallMove": {
+     "from": 3605,
+     "to": 3657,
+     "delta": -52,
+     "basis": "week 14"
+    },
+    "totalPoints": 406,
+    "overallRank": 3657,
+    "benchPoints": 2,
+    "value": 97,
+    "bank": 3,
+    "history": [
+     {
+      "w": 1,
+      "pts": 91,
+      "total": 91,
+      "rank": 89,
+      "overall": null
+     },
+     {
+      "w": 2,
+      "pts": 63,
+      "total": 154,
+      "rank": 2454,
+      "overall": null
+     },
+     {
+      "w": 3,
+      "pts": 76,
+      "total": 230,
+      "rank": 1298,
+      "overall": null
+     },
+     {
+      "w": 4,
+      "pts": 98,
+      "total": 328,
+      "rank": 1090,
+      "overall": null
+     },
+     {
+      "w": 5,
+      "pts": 42,
+      "total": 370,
+      "rank": 15491,
+      "overall": null
+     },
+     {
+      "w": 6,
+      "pts": 57,
+      "total": 427,
+      "rank": 4854,
+      "overall": null
+     },
+     {
+      "w": 7,
+      "pts": 40,
+      "total": 467,
+      "rank": 17886,
+      "overall": 490
+     },
+     {
+      "w": 8,
+      "pts": 56,
+      "total": 523,
+      "rank": 6553,
+      "overall": 6278
+     },
+     {
+      "w": 9,
+      "pts": 79,
+      "total": 602,
+      "rank": 2840,
+      "overall": 3022
+     },
+     {
+      "w": 10,
+      "pts": 51,
+      "total": 653,
+      "rank": 6630,
+      "overall": 2901
+     },
+     {
+      "w": 11,
+      "pts": 41,
+      "total": 694,
+      "rank": 15844,
+      "overall": 5231
+     },
+     {
+      "w": 12,
+      "pts": 79,
+      "total": 773,
+      "rank": 1451,
+      "overall": 3615
+     },
+     {
+      "w": 13,
+      "pts": 38,
+      "total": 811,
+      "rank": 15692,
+      "overall": 5086
+     },
+     {
+      "w": 14,
+      "pts": 62,
+      "total": 873,
+      "rank": 1369,
+      "overall": 3605
+     },
+     {
+      "w": 15,
+      "pts": null,
+      "total": 873,
+      "rank": 13507,
+      "overall": 3657
+     }
+    ],
+    "transfers": [
+     {
+      "w": 15,
+      "at": "2026-12-18T11:48:03.000Z",
+      "in": {
+       "name": "Lokesa",
+       "pos": "MID",
+       "club": "BEV",
+       "badge": "pro-club-14.png",
+       "photo": "pro-79477.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79477.png",
+       "price": 5
+      },
+      "out": {
+       "name": "Vetlesen",
+       "pos": "MID",
+       "club": "CLU",
+       "badge": "pro-club-2.png",
+       "photo": "pro-78539.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78539.png",
+       "price": 7
+      }
+     },
+     {
+      "w": 14,
+      "at": "2026-12-11T15:38:33.000Z",
+      "in": {
+       "name": "Drammeh",
+       "pos": "FWD",
+       "club": "STA",
+       "badge": "pro-club-4.png",
+       "photo": "pro-79456.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79456.png",
+       "price": 5.5
+      },
+      "out": {
+       "name": "Scheidler",
+       "pos": "FWD",
+       "club": "CHA",
+       "badge": "pro-club-15.png",
+       "photo": "pro-78885.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78885.png",
+       "price": 8.5
+      }
+     },
+     {
+      "w": 14,
+      "at": "2026-12-11T15:38:33.000Z",
+      "in": {
+       "name": "Kayembe",
+       "pos": "DEF",
+       "club": "GNK",
+       "badge": "pro-club-5.png",
+       "photo": "pro-76524.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/76524.png",
+       "price": 7
+      },
+      "out": {
+       "name": "Sylla",
+       "pos": "DEF",
+       "club": "USG",
+       "badge": "pro-club-580.png",
+       "photo": "pro-79274.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79274.png",
+       "price": 5
+      }
+     },
+     {
+      "w": 11,
+      "at": "2026-11-06T15:36:27.000Z",
+      "in": {
+       "name": "Van der Heyden",
+       "pos": "DEF",
+       "club": "GNT",
+       "badge": "pro-club-12.png",
+       "photo": "pro-79197.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79197.png",
+       "price": 5.5
+      },
+      "out": {
+       "name": "Cappelle",
+       "pos": "DEF",
+       "club": "ZWA",
+       "badge": "pro-club-9.png",
+       "photo": "pro-79082.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79082.png",
+       "price": 5
+      }
+     },
+     {
+      "w": 11,
+      "at": "2026-11-06T15:36:27.000Z",
+      "in": {
+       "name": "Vetlesen",
+       "pos": "MID",
+       "club": "CLU",
+       "badge": "pro-club-2.png",
+       "photo": "pro-78539.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78539.png",
+       "price": 7
+      },
+      "out": {
+       "name": "Virgili",
+       "pos": "MID",
+       "club": "CLU",
+       "badge": "pro-club-2.png",
+       "photo": "pro-79550.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79550.png",
+       "price": 5.5
+      }
+     },
+     {
+      "w": 11,
+      "at": "2026-11-06T15:36:27.000Z",
+      "in": {
+       "name": "Schoofs",
+       "pos": "MID",
+       "club": "LOM",
+       "badge": "pro-club-772.png",
+       "photo": "pro-79521.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79521.png",
+       "price": 6.5
+      },
+      "out": {
+       "name": "Heynen",
+       "pos": "MID",
+       "club": "GNK",
+       "badge": "pro-club-5.png",
+       "photo": "pro-1141.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/1141.png",
+       "price": 8.5
+      }
+     },
+     {
+      "w": 7,
+      "at": "2026-09-18T12:38:54.000Z",
+      "in": {
+       "name": "Romsaas",
+       "pos": "FWD",
+       "club": "CHA",
+       "badge": "pro-club-15.png",
+       "photo": "pro-79032.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79032.png",
+       "price": 6.5
+      },
+      "out": {
+       "name": "Hedl",
+       "pos": "FWD",
+       "club": "ZWA",
+       "badge": "pro-club-9.png",
+       "photo": "pro-79048.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79048.png",
+       "price": 6
+      }
+     },
+     {
+      "w": 6,
+      "at": "2026-09-08T08:24:27.000Z",
+      "in": {
+       "name": "Merlen",
+       "pos": "MID",
+       "club": "STV",
+       "badge": "pro-club-1.png",
+       "photo": "pro-79150.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79150.png",
+       "price": 5.5
+      },
+      "out": {
+       "name": "Ake",
+       "pos": "MID",
+       "club": "ZWA",
+       "badge": "pro-club-9.png",
+       "photo": "pro-79245.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79245.png",
+       "price": 5.5
+      }
+     },
+     {
+      "w": 5,
+      "at": "2026-09-04T17:08:26.000Z",
+      "in": {
+       "name": "Hedl",
+       "pos": "FWD",
+       "club": "ZWA",
+       "badge": "pro-club-9.png",
+       "photo": "pro-79048.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79048.png",
+       "price": 6
+      },
+      "out": {
+       "name": "Bazdar",
+       "pos": "FWD",
+       "club": "STV",
+       "badge": "pro-club-1.png",
+       "photo": "pro-79548.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79548.png",
+       "price": 5.5
+      }
+     },
+     {
+      "w": 4,
+      "at": "2026-08-28T11:02:02.000Z",
+      "in": {
+       "name": "Bazdar",
+       "pos": "FWD",
+       "club": "STV",
+       "badge": "pro-club-1.png",
+       "photo": "pro-79548.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79548.png",
+       "price": 5.5
+      },
+      "out": {
+       "name": "Sakamoto",
+       "pos": "FWD",
+       "club": "WES",
+       "badge": "pro-club-11.png",
+       "photo": "pro-78956.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78956.png",
+       "price": 7
+      }
+     },
+     {
+      "w": 4,
+      "at": "2026-08-28T11:02:02.000Z",
+      "in": {
+       "name": "Florucz",
+       "pos": "MID",
+       "club": "USG",
+       "badge": "pro-club-580.png",
+       "photo": "pro-79022.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79022.png",
+       "price": 8.5
+      },
+      "out": {
+       "name": "Abid",
+       "pos": "MID",
+       "club": "STA",
+       "badge": "pro-club-4.png",
+       "photo": "pro-79033.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79033.png",
+       "price": 7
+      }
+     }
+    ],
+    "chip": null,
+    "squad": [
+     {
+      "id": 79396,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Pieklak",
+      "drivers": [],
+      "photo": "pro-79396.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79396.png",
+      "pos": "GK",
+      "club": "LOM",
+      "opponent": "LAL (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-19T19:45:00.000Z",
+      "score": null
+     },
+     {
+      "id": 76524,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Kayembe",
+      "drivers": [],
+      "photo": "pro-76524.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/76524.png",
+      "pos": "DEF",
+      "club": "GNK",
+      "opponent": "CHA (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-19T19:45:00.000Z",
+      "score": null
+     },
+     {
+      "id": 78903,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Araujo",
+      "drivers": [],
+      "photo": "pro-78903.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78903.png",
+      "pos": "DEF",
+      "club": "GNT",
+      "opponent": "WES (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T18:15:00.000Z",
+      "score": null
+     },
+     {
+      "id": 78377,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Sykes",
+      "drivers": [],
+      "photo": "pro-78377.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78377.png",
+      "pos": "DEF",
+      "club": "USG",
+      "opponent": "CLU (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T17:30:00.000Z",
+      "score": null
+     },
+     {
+      "id": 79477,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Lokesa",
+      "drivers": [],
+      "photo": "pro-79477.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79477.png",
+      "pos": "MID",
+      "club": "BEV",
+      "opponent": "KVM (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "score": null
+     },
+     {
+      "id": 79033,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Abid",
+      "drivers": [],
+      "photo": "pro-79033.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79033.png",
+      "pos": "MID",
+      "club": "STA",
+      "opponent": "AND (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T12:30:00.000Z",
+      "score": null
+     },
+     {
+      "id": 79176,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Forbs",
+      "drivers": [],
+      "photo": "pro-79176.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79176.png",
+      "pos": "MID",
+      "club": "CLU",
+      "opponent": "USG (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T17:30:00.000Z",
+      "score": null
+     },
+     {
+      "id": 79275,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Zeneli",
+      "drivers": [],
+      "photo": "pro-79275.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79275.png",
+      "pos": "MID",
+      "club": "USG",
+      "opponent": "CLU (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T17:30:00.000Z",
+      "score": null
+     },
+     {
+      "id": 79510,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Bassette",
+      "drivers": [],
+      "photo": "pro-79510.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79510.png",
+      "pos": "FWD",
+      "club": "WES",
+      "opponent": "GNT (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T18:15:00.000Z",
+      "score": null
+     },
+     {
+      "id": 79456,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Drammeh",
+      "drivers": [],
+      "photo": "pro-79456.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79456.png",
+      "pos": "FWD",
+      "club": "STA",
+      "opponent": "AND (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": true,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T12:30:00.000Z",
+      "score": null
+     },
+     {
+      "id": 79021,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Tresoldi",
+      "drivers": [],
+      "photo": "pro-79021.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79021.png",
+      "pos": "FWD",
+      "club": "CLU",
+      "opponent": "USG (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 2,
+      "captain": true,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T17:30:00.000Z",
+      "score": null
+     },
+     {
+      "id": 374,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Roef",
+      "drivers": [],
+      "photo": "pro-374.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/374.png",
+      "pos": "GK",
+      "club": "GNT",
+      "opponent": "WES (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": true,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T18:15:00.000Z",
+      "score": null
+     },
+     {
+      "id": 79231,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Van Den Kerkhof",
+      "drivers": [],
+      "photo": "pro-79231.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79231.png",
+      "pos": "DEF",
+      "club": "CHA",
+      "opponent": "GNK (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": true,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-19T19:45:00.000Z",
+      "score": null
+     },
+     {
+      "id": 79239,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Opoku",
+      "drivers": [
+       {
+        "label": "played 90 min",
+        "points": 2
+       }
+      ],
+      "photo": "pro-79239.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79239.png",
+      "pos": "DEF",
+      "club": "OHL",
+      "opponent": "ANT (A)",
+      "points": 2,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": true,
+      "minutes": 90,
+      "state": "done",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-18T19:45:00.000Z",
+      "score": "1-0"
+     },
+     {
+      "id": 78627,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Pflucke",
+      "drivers": [],
+      "photo": "pro-78627.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78627.png",
+      "pos": "MID",
+      "club": "CHA",
+      "opponent": "GNK (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": true,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-19T19:45:00.000Z",
+      "score": null
+     }
+    ],
+    "playersPlayed": 0,
+    "playersLive": 0,
+    "playersLeft": 11
+   },
+   {
+    "game": "PRO",
+    "id": 92278,
+    "name": "All Work",
+    "gwPoints": 0,
+    "gwRank": 17084,
+    "weekMove": {
+     "from": 9576,
+     "to": 17084,
+     "delta": -7508,
+     "basis": "week 14"
+    },
+    "overallMove": {
+     "from": 6535,
+     "to": 6663,
+     "delta": -128,
+     "basis": "week 14"
+    },
+    "totalPoints": 380,
+    "overallRank": 6663,
+    "benchPoints": 0,
+    "value": 98,
+    "bank": 2,
+    "history": [
+     {
+      "w": 1,
+      "pts": 56,
+      "total": 56,
+      "rank": 5106,
+      "overall": null
+     },
+     {
+      "w": 2,
+      "pts": 68,
+      "total": 124,
+      "rank": 1322,
+      "overall": null
+     },
+     {
+      "w": 3,
+      "pts": 57,
+      "total": 181,
+      "rank": 5581,
+      "overall": null
+     },
+     {
+      "w": 4,
+      "pts": 96,
+      "total": 277,
+      "rank": 1200,
+      "overall": null
+     },
+     {
+      "w": 5,
+      "pts": 43,
+      "total": 320,
+      "rank": 15024,
+      "overall": null
+     },
+     {
+      "w": 6,
+      "pts": 54,
+      "total": 374,
+      "rank": 6387,
+      "overall": null
+     },
+     {
+      "w": 7,
+      "pts": 58,
+      "total": 432,
+      "rank": 5345,
+      "overall": 1488
+     },
+     {
+      "w": 8,
+      "pts": 67,
+      "total": 499,
+      "rank": 1353,
+      "overall": 1364
+     },
+     {
+      "w": 9,
+      "pts": 47,
+      "total": 546,
+      "rank": 14014,
+      "overall": 8075
+     },
+     {
+      "w": 10,
+      "pts": 37,
+      "total": 583,
+      "rank": 15926,
+      "overall": 10118
+     },
+     {
+      "w": 11,
+      "pts": 88,
+      "total": 671,
+      "rank": 160,
+      "overall": 3370
+     },
+     {
+      "w": 12,
+      "pts": 51,
+      "total": 722,
+      "rank": 14816,
+      "overall": 5596
+     },
+     {
+      "w": 13,
+      "pts": 44,
+      "total": 766,
+      "rank": 11536,
+      "overall": 6344
+     },
+     {
+      "w": 14,
+      "pts": 46,
+      "total": 812,
+      "rank": 9576,
+      "overall": 6535
+     },
+     {
+      "w": 15,
+      "pts": null,
+      "total": 812,
+      "rank": 17084,
+      "overall": 6663
+     }
+    ],
+    "transfers": [
+     {
+      "w": 14,
+      "at": "2026-11-30T10:36:59.000Z",
+      "in": {
+       "name": "Eckert",
+       "pos": "FWD",
+       "club": "STA",
+       "badge": "pro-club-4.png",
+       "photo": "pro-78375.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78375.png",
+       "price": 7.5
+      },
+      "out": {
+       "name": "Bassette",
+       "pos": "FWD",
+       "club": "WES",
+       "badge": "pro-club-11.png",
+       "photo": "pro-79510.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79510.png",
+       "price": 6.5
+      }
+     },
+     {
+      "w": 14,
+      "at": "2026-11-30T10:36:59.000Z",
+      "in": {
+       "name": "Ngoura",
+       "pos": "FWD",
+       "club": "CER",
+       "badge": "pro-club-768.png",
+       "photo": "pro-78944.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78944.png",
+       "price": 6.5
+      },
+      "out": {
+       "name": "Scheidler",
+       "pos": "FWD",
+       "club": "CHA",
+       "badge": "pro-club-15.png",
+       "photo": "pro-78885.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78885.png",
+       "price": 8.5
+      }
+     },
+     {
+      "w": 12,
+      "at": "2026-11-19T15:22:01.000Z",
+      "in": {
+       "name": "Bassette",
+       "pos": "FWD",
+       "club": "WES",
+       "badge": "pro-club-11.png",
+       "photo": "pro-79510.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79510.png",
+       "price": 6.5
+      },
+      "out": {
+       "name": "Bentayeb",
+       "pos": "FWD",
+       "club": "AND",
+       "badge": "pro-club-13.png",
+       "photo": "pro-79572.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79572.png",
+       "price": 6
+      }
+     },
+     {
+      "w": 11,
+      "at": "2026-11-03T20:24:32.000Z",
+      "in": {
+       "name": "Patris",
+       "pos": "DEF",
+       "club": "USG",
+       "badge": "pro-club-580.png",
+       "photo": "pro-76309.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/76309.png",
+       "price": 6
+      },
+      "out": {
+       "name": "Burgess",
+       "pos": "DEF",
+       "club": "GNT",
+       "badge": "pro-club-12.png",
+       "photo": "pro-76561.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/76561.png",
+       "price": 7
+      }
+     },
+     {
+      "w": 11,
+      "at": "2026-11-03T20:24:32.000Z",
+      "in": {
+       "name": "Saito",
+       "pos": "MID",
+       "club": "WES",
+       "badge": "pro-club-11.png",
+       "photo": "pro-79278.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79278.png",
+       "price": 5.5
+      },
+      "out": {
+       "name": "Nielsen",
+       "pos": "MID",
+       "club": "STA",
+       "badge": "pro-club-4.png",
+       "photo": "pro-76572.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/76572.png",
+       "price": 6
+      }
+     },
+     {
+      "w": 10,
+      "at": "2026-10-30T14:32:37.000Z",
+      "in": {
+       "name": "Sonko",
+       "pos": "MID",
+       "club": "GNT",
+       "badge": "pro-club-12.png",
+       "photo": "pro-78690.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78690.png",
+       "price": 6.5
+      },
+      "out": {
+       "name": "Merlen",
+       "pos": "MID",
+       "club": "STV",
+       "badge": "pro-club-1.png",
+       "photo": "pro-79150.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79150.png",
+       "price": 5.5
+      }
+     },
+     {
+      "w": 9,
+      "at": "2026-10-23T06:49:23.000Z",
+      "in": {
+       "name": "Scheidler",
+       "pos": "FWD",
+       "club": "CHA",
+       "badge": "pro-club-15.png",
+       "photo": "pro-78885.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78885.png",
+       "price": 8.5
+      },
+      "out": {
+       "name": "Biondic",
+       "pos": "FWD",
+       "club": "USG",
+       "badge": "pro-club-580.png",
+       "photo": "pro-79273.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79273.png",
+       "price": 6
+      }
+     },
+     {
+      "w": 7,
+      "at": "2026-09-18T12:41:28.000Z",
+      "in": {
+       "name": "Reyners",
+       "pos": "MID",
+       "club": "LOM",
+       "badge": "pro-club-772.png",
+       "photo": "pro-78750.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78750.png",
+       "price": 5.5
+      },
+      "out": {
+       "name": "Muja",
+       "pos": "MID",
+       "club": "STV",
+       "badge": "pro-club-1.png",
+       "photo": null,
+       "photoSource": null,
+       "price": 6
+      }
+     },
+     {
+      "w": 6,
+      "at": "2026-09-06T18:43:06.000Z",
+      "in": {
+       "name": "Zeneli",
+       "pos": "MID",
+       "club": "USG",
+       "badge": "pro-club-580.png",
+       "photo": "pro-79275.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79275.png",
+       "price": 6.5
+      },
+      "out": {
+       "name": "Balikwisha",
+       "pos": "MID",
+       "club": "OHL",
+       "badge": "pro-club-6.png",
+       "photo": "pro-65301.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/65301.png",
+       "price": 7
+      }
+     },
+     {
+      "w": 5,
+      "at": "2026-09-04T17:19:38.000Z",
+      "in": {
+       "name": "Ementa",
+       "pos": "FWD",
+       "club": "ZWA",
+       "badge": "pro-club-9.png",
+       "photo": "pro-79216.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79216.png",
+       "price": 6.5
+      },
+      "out": {
+       "name": "?",
+       "pos": "?",
+       "club": "",
+       "badge": null,
+       "photo": null,
+       "photoSource": null,
+       "price": 6.5
+      }
+     },
+     {
+      "w": 3,
+      "at": "2026-08-19T09:24:03.000Z",
+      "in": {
+       "name": "Somers",
+       "pos": "MID",
+       "club": "ANT",
+       "badge": "pro-club-581.png",
+       "photo": "pro-73779.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/73779.png",
+       "price": 8
+      },
+      "out": {
+       "name": "?",
+       "pos": "?",
+       "club": "",
+       "badge": null,
+       "photo": null,
+       "photoSource": null,
+       "price": 8.5
+      }
+     },
+     {
+      "w": 3,
+      "at": "2026-08-19T09:23:01.000Z",
+      "in": {
+       "name": "Lee",
+       "pos": "DEF",
+       "club": "CLU",
+       "badge": "pro-club-2.png",
+       "photo": "pro-79534.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79534.png",
+       "price": 6.5
+      },
+      "out": {
+       "name": "?",
+       "pos": "?",
+       "club": "",
+       "badge": null,
+       "photo": null,
+       "photoSource": null,
+       "price": 5
+      }
+     },
+     {
+      "w": 2,
+      "at": "2026-08-10T09:07:10.000Z",
+      "in": {
+       "name": "Frey",
+       "pos": "FWD",
+       "club": "ANT",
+       "badge": "pro-club-581.png",
+       "photo": "pro-79530.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79530.png",
+       "price": 6.5
+      },
+      "out": {
+       "name": "Cvetkovic",
+       "pos": "FWD",
+       "club": "AND",
+       "badge": "pro-club-13.png",
+       "photo": "pro-79024.png",
+       "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79024.png",
+       "price": 8.5
+      }
+     }
+    ],
+    "chip": null,
+    "squad": [
+     {
+      "id": 374,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Roef",
+      "drivers": [],
+      "photo": "pro-374.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/374.png",
+      "pos": "GK",
+      "club": "GNT",
+      "opponent": "WES (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T18:15:00.000Z",
+      "score": null
+     },
+     {
+      "id": 79231,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Van Den Kerkhof",
+      "drivers": [],
+      "photo": "pro-79231.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79231.png",
+      "pos": "DEF",
+      "club": "CHA",
+      "opponent": "GNK (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-19T19:45:00.000Z",
+      "score": null
+     },
+     {
+      "id": 76309,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Patris",
+      "drivers": [],
+      "photo": "pro-76309.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/76309.png",
+      "pos": "DEF",
+      "club": "USG",
+      "opponent": "CLU (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T17:30:00.000Z",
+      "score": null
+     },
+     {
+      "id": 99,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Mechele",
+      "drivers": [],
+      "photo": "pro-99.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/99.png",
+      "pos": "DEF",
+      "club": "CLU",
+      "opponent": "USG (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T17:30:00.000Z",
+      "score": null
+     },
+     {
+      "id": 78781,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Seys",
+      "drivers": [],
+      "photo": "pro-78781.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78781.png",
+      "pos": "DEF",
+      "club": "CLU",
+      "opponent": "USG (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T17:30:00.000Z",
+      "score": null
+     },
+     {
+      "id": 79275,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Zeneli",
+      "drivers": [],
+      "photo": "pro-79275.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79275.png",
+      "pos": "MID",
+      "club": "USG",
+      "opponent": "CLU (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T17:30:00.000Z",
+      "score": null
+     },
+     {
+      "id": 78690,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Sonko",
+      "drivers": [],
+      "photo": "pro-78690.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78690.png",
+      "pos": "MID",
+      "club": "GNT",
+      "opponent": "WES (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T18:15:00.000Z",
+      "score": null
+     },
+     {
+      "id": 1141,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Heynen",
+      "drivers": [],
+      "photo": "pro-1141.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/1141.png",
+      "pos": "MID",
+      "club": "GNK",
+      "opponent": "CHA (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-19T19:45:00.000Z",
+      "score": null
+     },
+     {
+      "id": 78944,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Ngoura",
+      "drivers": [],
+      "photo": "pro-78944.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78944.png",
+      "pos": "FWD",
+      "club": "CER",
+      "opponent": "ZWA (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-19T17:15:00.000Z",
+      "score": null
+     },
+     {
+      "id": 78375,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Eckert",
+      "drivers": [],
+      "photo": "pro-78375.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/78375.png",
+      "pos": "FWD",
+      "club": "STA",
+      "opponent": "AND (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": true,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T12:30:00.000Z",
+      "score": null
+     },
+     {
+      "id": 79508,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Durosinmi",
+      "drivers": [],
+      "photo": "pro-79508.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79508.png",
+      "pos": "FWD",
+      "club": "GNK",
+      "opponent": "CHA (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 2,
+      "captain": true,
+      "vice": false,
+      "bench": false,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-19T19:45:00.000Z",
+      "score": null
+     },
+     {
+      "id": 404,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Coosemans",
+      "drivers": [],
+      "photo": "pro-404.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/404.png",
+      "pos": "GK",
+      "club": "AND",
+      "opponent": "STA (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": true,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T12:30:00.000Z",
+      "score": null
+     },
+     {
+      "id": 79274,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Sylla",
+      "drivers": [],
+      "photo": "pro-79274.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79274.png",
+      "pos": "DEF",
+      "club": "USG",
+      "opponent": "CLU (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": true,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T17:30:00.000Z",
+      "score": null
+     },
+     {
+      "id": 79278,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Saito",
+      "drivers": [],
+      "photo": "pro-79278.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79278.png",
+      "pos": "MID",
+      "club": "WES",
+      "opponent": "GNT (H)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": true,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T18:15:00.000Z",
+      "score": null
+     },
+     {
+      "id": 79550,
+      "credit": {},
+      "minuteLog": {
+       "goal": [],
+       "assist": [],
+       "yellow": [],
+       "red": [],
+       "ownGoal": [],
+       "penaltySave": [],
+       "penaltyMiss": []
+      },
+      "name": "Virgili",
+      "drivers": [],
+      "photo": "pro-79550.png",
+      "photoSource": "https://fanarena.s3.eu-west-1.amazonaws.com/players/79550.png",
+      "pos": "MID",
+      "club": "CLU",
+      "opponent": "USG (A)",
+      "points": 0,
+      "bonus": 0,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "bench": true,
+      "minutes": 0,
+      "state": "upcoming",
+      "goals": 0,
+      "assists": 0,
+      "cleanSheet": false,
+      "yellow": 0,
+      "red": 0,
+      "ownGoals": 0,
+      "penaltySaves": 0,
+      "penaltyMisses": 0,
+      "bps": 0,
+      "kickoff": "2026-12-20T17:30:00.000Z",
+      "score": null
+     }
+    ],
+    "playersPlayed": 0,
+    "playersLive": 0,
+    "playersLeft": 11
+   }
+  ],
+  "matches": [
+   {
+    "id": 43902,
+    "home": "ANT",
+    "away": "OHL",
+    "homeBadge": "pro-club-581.png",
+    "awayBadge": "pro-club-6.png",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "started": true,
+    "finished": true,
+    "kickoff": "2026-12-18T19:45:00.000Z"
+   },
+   {
+    "id": 43903,
+    "home": "BEV",
+    "away": "KVM",
+    "homeBadge": "pro-club-14.png",
+    "awayBadge": "pro-club-8.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-19T15:00:00.000Z"
+   },
+   {
+    "id": 43901,
+    "home": "CER",
+    "away": "ZWA",
+    "homeBadge": "pro-club-768.png",
+    "awayBadge": "pro-club-9.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-19T17:15:00.000Z"
+   },
+   {
+    "id": 43899,
+    "home": "LOM",
+    "away": "LAL",
+    "homeBadge": "pro-club-772.png",
+    "awayBadge": "pro-club-788.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-19T19:45:00.000Z"
+   },
+   {
+    "id": 43900,
+    "home": "CHA",
+    "away": "GNK",
+    "homeBadge": "pro-club-15.png",
+    "awayBadge": "pro-club-5.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-19T19:45:00.000Z"
+   },
+   {
+    "id": 43898,
+    "home": "STA",
+    "away": "AND",
+    "homeBadge": "pro-club-4.png",
+    "awayBadge": "pro-club-13.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-20T12:30:00.000Z"
+   },
+   {
+    "id": 43897,
+    "home": "STV",
+    "away": "KOR",
+    "homeBadge": "pro-club-1.png",
+    "awayBadge": "pro-club-3.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-20T15:00:00.000Z"
+   },
+   {
+    "id": 43896,
+    "home": "USG",
+    "away": "CLU",
+    "homeBadge": "pro-club-580.png",
+    "awayBadge": "pro-club-2.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-20T17:30:00.000Z"
+   },
+   {
+    "id": 43895,
+    "home": "WES",
+    "away": "GNT",
+    "homeBadge": "pro-club-11.png",
+    "awayBadge": "pro-club-12.png",
+    "homeGoals": null,
+    "awayGoals": null,
+    "started": false,
+    "finished": false,
+    "kickoff": "2026-12-20T18:15:00.000Z"
+   }
+  ],
+  "next": {
+   "week": 15,
+   "deadline": "2026-12-26T12:30:00.000Z"
+  }
+ },
+ "ticker": [
+  {
+   "id": "FPL:95:goal:0:",
+   "ts": "2026-12-19T12:37:01+00:00",
+   "backfilled": false,
+   "kind": "goal",
+   "label": "goal",
+   "player": "O.Dango",
+   "club": "BRE",
+   "photo": "fpl-533463.png",
+   "opponent": "NEW (H)",
+   "score": "1-0",
+   "at": "2026-12-19T12:35:00+00:00",
+   "minute": 5,
+   "points": 5,
+   "teams": [
+    {
+     "team": "Cabo Merde",
+     "game": "FPL",
+     "multiplier": 1,
+     "bench": false
+    }
+   ]
+  },
+  {
+   "id": "FPL:106:assist:0:",
+   "ts": "2026-12-19T12:37:01+00:00",
+   "backfilled": false,
+   "kind": "assist",
+   "label": "assist",
+   "player": "Thiago",
+   "club": "BRE",
+   "photo": "fpl-502500.png",
+   "opponent": "NEW (H)",
+   "score": "1-0",
+   "at": "2026-12-19T12:35:00+00:00",
+   "minute": 5,
+   "points": 3,
+   "teams": [
+    {
+     "team": "Cabo Merde",
+     "game": "FPL",
+     "multiplier": 1,
+     "bench": false
+    }
+   ]
+  }
+ ],
+ "live": true,
+ "nextKickoff": "2026-12-19T15:00:00+00:00"
+}
